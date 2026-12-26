@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إعلانات modyalaf بالذكاء الاصطناعي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== الألوان ===== */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7eddd,#17110c);
+--card:light-dark(#fffaf2,#221911);
+--ink:light-dark(#2a1a0f,#f5e6cf);
+--soft:light-dark(#6e5643,#c9b195);
+--line:light-dark(#e6d3b6,#3a2b1e);
+--sun:#e2571c;
+--sun2:light-dark(#b8410e,#ff7a3d);
+--indigo:light-dark(#1f2b63,#9fb0ff);
+--hero:light-dark(#d9561d,#8a2f0c);
+--good:light-dark(#1d6b44,#6fd49c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,4vw,40px);margin-bottom:10px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px;max-width:62ch}
+
+/* ===== الواجهة ===== */
+nav{position:sticky;top:0;z-index:5;background:var(--hero);color:#fff;display:flex;gap:16px;align-items:center;padding:10px max(5vw,16px)}
+nav b{font-family:Alexandria,sans-serif;font-size:18px;letter-spacing:.3px}
+nav .links{display:flex;gap:6px;margin-inline-start:auto;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:8px 12px;border-radius:99px;font-size:14px;background:rgba(255,255,255,.14)}
+nav .links a:hover{background:rgba(255,255,255,.26)}
+.hero{background:var(--hero);color:#fff;padding-top:clamp(20px,4vw,48px);padding-bottom:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero h1{font-size:clamp(28px,4.4vw,46px);margin:8px 0 10px;font-weight:800}
+.hero p{font-size:17px;color:#ffe9d9;max-width:44ch}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;color:#8a2f0c;border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:block}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 clamp(16px,3vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;font:600 16px/1 "IBM Plex Sans Arabic",sans-serif;text-decoration:none;cursor:pointer}
+.btn.w{background:#fff;color:#8a2f0c}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.btn.s{background:var(--sun);color:#fff}
+.btn.i{background:var(--indigo);color:light-dark(#fff,#0d1330)}
+.btn:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--indigo);outline-offset:2px}
+.phones{display:flex;gap:clamp(8px,1.6vw,18px);justify-content:center;align-items:flex-end;padding-top:10px}
+.phone{flex:1 1 0;max-width:190px;aspect-ratio:9/18.5;border-radius:28px;background:#0e0a07;padding:7px;box-shadow:0 24px 40px rgba(60,15,0,.35);position:relative;margin-bottom:-34px}
+.phone:nth-child(2){margin-bottom:0;max-width:210px}
+.phone video{pointer-events:none;border-radius:0}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block;background:#2a1a0f}
+.phone::before{content:"";position:absolute;top:13px;left:50%;width:34%;height:6px;border-radius:9px;background:#0e0a07;transform:translateX(-50%);z-index:2}
+.phone span{position:absolute;bottom:16px;inset-inline:16px;font-size:13px;color:#fff;background:rgba(0,0,0,.45);border-radius:9px;padding:4px 8px;text-align:center}
+.dunes{display:block;width:100%;height:70px;margin-top:-1px}
+
+/* ===== العرض ===== */
+.offer{background:var(--indigo);color:light-dark(#fff,#0d1330)}
+.offer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.offer h2{font-size:clamp(22px,3vw,30px);margin:0}
+.offer p{margin:4px 0 0;opacity:.85}
+.count{display:flex;gap:10px}
+.count div{background:light-dark(rgba(255,255,255,.12),rgba(13,19,48,.12));border-radius:14px;padding:8px 10px;text-align:center;min-width:64px}
+.count b{display:block;font:800 28px/1.1 Alexandria,sans-serif}
+.count small{font-size:13px;opacity:.85}
+
+/* ===== الحاسبة ===== */
+.calc{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start;margin-top:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2.6vw,28px)}
+.row{padding-block:18px;border-bottom:1px solid var(--line)}
+.row:first-child{padding-top:0}.row:last-child{border:0;padding-bottom:0}
+.rh{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:10px;flex-wrap:wrap}
+.rh h3{font-size:18px}
+.rh output{font:800 22px/1 Alexandria,sans-serif;color:var(--sun2)}
+.hint{color:var(--soft);font-size:14px;margin:8px 0 0}
+.amt{margin:10px 0 0;font:700 17px/1.4 Alexandria,"IBM Plex Sans Arabic",sans-serif;color:var(--good)}
+.amt s{color:var(--soft);font-weight:600;font-size:14px;margin-inline-start:6px}
+.amt small{font:500 13px "IBM Plex Sans Arabic",sans-serif;color:var(--soft);margin-inline-start:6px}
+.opt em{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--good);margin-top:3px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to left,var(--sun) var(--p,30%),var(--line) var(--p,30%))}
+input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:4px;border-radius:4px;background:var(--sun)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--sun);margin-top:-7px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--sun)}
+.tl{display:flex;height:6px;border-radius:3px;overflow:hidden;margin-top:6px;background:var(--line)}
+.tl i{flex:1;border-inline-start:2px solid var(--card);background:var(--sun);opacity:.9;transition:opacity .2s}
+.tl i.off{background:transparent}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:4px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;min-height:56px;background:var(--bg)}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--sun);flex:none}
+.opt b{display:block;font-weight:600}
+.opt small{color:var(--soft);font-size:13px}
+#v1box{cursor:pointer}
+.vopts{grid-template-columns:minmax(0,1fr);align-items:start;gap:8px}
+.vopts .opt{min-height:0;padding:10px 12px}
+.vopts .opt > span{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center;width:100%}
+.vopts .opt b{grid-column:1}
+.vopts .opt small,.vopts .dial{grid-column:1}
+.vopts .opt em{grid-column:2;grid-row:1/span 2;margin:0;white-space:nowrap}
+.dial{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.dial label{display:flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:13px;min-height:34px;cursor:pointer;background:var(--card)}
+.dial input{width:18px;height:18px;margin:0}
+.dial label:has(input:checked){border-color:var(--sun);font-weight:600}
+.opt:has(> input:checked){border-color:var(--sun);background:light-dark(#fff1e6,#2e1d12)}
+.revs{display:flex;gap:6px;margin-top:10px}
+.revs i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.revs i.free{background:var(--good)}.revs i.paid{background:var(--sun)}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 22px/1 Alexandria,sans-serif;cursor:pointer}
+.stepper input{width:64px;height:44px;text-align:center;font:700 18px Alexandria,sans-serif;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.presets button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.presets button:hover{border-color:var(--sun)}
+
+.sum{position:sticky;top:76px}
+.sum h3{font-size:18px;margin-bottom:12px}
+.lines{list-style:none;margin:0;padding:0;font-size:15px}
+.lines li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.lines li span:last-child{font-weight:600;white-space:nowrap}
+.lines li.disc span:last-child{color:var(--good)}
+.total{margin:16px 0 6px}
+.old{color:var(--soft);text-decoration:line-through;font-size:18px;font-weight:600}
+.new{font:800 clamp(40px,6vw,54px)/1.05 Alexandria,sans-serif;color:var(--sun2)}
+.new small{font-size:20px;font-weight:700}
+.save{display:inline-block;background:light-dark(#dff3e7,#173527);color:var(--good);border-radius:99px;padding:3px 12px;font-weight:600;font-size:14px;margin-top:6px}
+.meta{color:var(--soft);font-size:14px;margin:10px 0 16px}
+.sum .btn{width:100%;margin-top:8px}
+.note{font-size:14px;color:var(--soft);min-height:22px;margin-top:8px}
+textarea#sumtxt{position:absolute;opacity:0;pointer-events:none;height:1px;width:1px}
+
+/* ===== النماذج ===== */
+.work{background:var(--card);border-block:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;background:#2a1a0f;aspect-ratio:9/16;position:relative}
+.gal video,.gal img.clip{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;bottom:0;inset-inline:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:14px}
+.gal .empty{display:grid;place-items:center;text-align:center;background:var(--bg);border:2px dashed var(--line);color:var(--soft);padding:16px;font-size:15px}
+.kind{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:30px}
+.kind h3{font-size:22px}
+.kind span{background:var(--indigo);color:light-dark(#fff,#0d1330);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600}
+.kind+.lead{margin-top:6px}
+.gal figcaption b{display:block;font-size:15px}
+.gal figcaption small{opacity:.85;font-size:13px}
+.snd{position:absolute;top:10px;inset-inline-end:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+.snd svg{width:22px;height:22px}
+.snd.on{background:var(--sun)}
+.exp{position:absolute;top:10px;inset-inline-start:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+.exp svg{width:20px;height:20px}
+.box{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);display:grid;place-items:center;padding:16px}
+.box img{max-height:90vh;max-width:100%;border-radius:16px;display:block}
+.box .x{position:absolute;top:max(14px,env(safe-area-inset-top,0px));inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#000;font:700 26px/1 Alexandria,sans-serif;cursor:pointer}
+
+.exp:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.snd:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.addr{display:flex;align-items:center;gap:12px;margin-top:18px;background:rgba(255,255,255,.12);border-radius:16px;padding:12px 16px}
+.addr svg{width:48px;height:24px;flex:none;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+.addr b{display:block;font-size:15px}
+.addr span{color:#ffe9d9;font-size:15px}
+
+/* ===== الخطوات والمميزات ===== */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sun);color:#fff;font:800 18px Alexandria,sans-serif;margin-bottom:10px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:15px;margin:0}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px;margin-top:18px;padding:0;list-style:none}
+.inc li{padding-inline-start:28px;position:relative}
+.inc li::before{content:"";position:absolute;inset-inline-start:0;top:7px;width:16px;height:9px;border-inline-start:3px solid var(--good);border-bottom:3px solid var(--good);transform:rotate(-45deg) scaleX(-1)}
+
+/* ===== الفريق ===== */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.team div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--indigo);border-radius:18px;padding:18px}
+.team b{display:block;font-size:17px;margin-bottom:4px}
+.team p{color:var(--soft);font-size:15px;margin:0}
+@media(max-width:900px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.team{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== الأسئلة ===== */
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px;margin-top:10px}
+summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";font:700 22px/1 Alexandria,sans-serif;color:var(--sun2)}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft)}
+
+/* ===== التواصل ===== */
+footer{background:var(--hero);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+footer h2{color:#fff}
+footer p{color:#ffe9d9}
+.socials{display:grid;gap:10px}
+.soc{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.12);border-radius:16px;padding:14px 16px;text-decoration:none;min-height:64px}
+.soc:hover{background:rgba(255,255,255,.22)}
+.soc svg{width:32px;height:32px;flex:none}
+.soc b{display:block;font-size:17px}
+.soc small{color:#ffe1cc;font-size:14px}
+.fine{margin-top:28px;font-size:13px;color:#ffd6bd}
+
+@media(max-width:900px){
+.hero .wrap,.calc,footer .wrap{grid-template-columns:minmax(0,1fr)}
+.sum{position:static}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.inc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.phone{max-width:150px}.phone:nth-child(2){max-width:165px}
+}
+@media(max-width:600px){
+.hero{padding-top:14px}
+.hero .pill{display:none}
+.hero h1{font-size:27px;margin:0 0 8px}
+.hero p{font-size:15px;margin:0}
+.cta{margin:12px 0 14px}
+.cta .btn{min-height:44px;padding:0 16px;font-size:15px}
+.hero .wrap{gap:4px}
+}
+@media(max-width:520px){
+nav .links a:nth-child(n+3){display:none}
+.steps,.inc{grid-template-columns:minmax(0,1fr)}
+.count div{min-width:54px;padding:6px}
+.count b{font-size:22px}
+}
+/* ===== الشروط ===== */
+.terms{background:var(--card);border-block:1px solid var(--line)}
+.tsum{list-style:none;counter-reset:t;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.tsum li{counter-increment:t;position:relative;padding:12px 14px;padding-inline-start:48px;background:var(--bg);border:1px solid var(--line);border-radius:14px;font-size:15px}
+.tsum li::before{content:counter(t);position:absolute;inset-inline-start:12px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--indigo);color:light-dark(#fff,#0d1330);display:grid;place-items:center;font:700 14px Alexandria,sans-serif}
+.tfull{margin-top:16px;background:var(--bg)}
+.tbody h3{font-size:17px;margin:14px 0 6px}
+.tbody p{color:var(--soft);font-size:15px}
+.tbody b{color:var(--ink)}
+.tver{font-size:13px}
+.agree{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:14px;padding:12px;margin-top:4px;cursor:pointer;font-size:15px;background:var(--bg)}
+.agree input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--good);flex:none}
+.agree:has(input:checked){border-color:var(--good)}
+.agree.need{border-color:var(--sun)}
+.agree a{color:var(--sun2);font-weight:600}
+.btn[aria-disabled=true]{opacity:.45}
+@media(max-width:900px){.tsum{grid-template-columns:minmax(0,1fr)}}
+/* الشروط: خط أصغر ومسافات أقل، بدون حذف أي شرط */
+.terms{padding-block:clamp(20px,3vw,44px)}
+.terms .lead{font-size:14px;margin-bottom:0}
+.tsum{gap:6px 12px;margin-top:12px}
+.tsum li{font-size:14px;line-height:1.5;padding:7px 10px;padding-inline-start:38px;border-radius:11px}
+.tsum li::before{width:22px;height:22px;top:8px;inset-inline-start:9px;font-size:12px}
+.tfull{margin-top:10px}
+.tfull summary{padding:11px 0;font-size:15px}
+.tbody h3{font-size:15px;margin:10px 0 3px}
+.tbody p{font-size:14px;line-height:1.55;margin-bottom:6px}
+@media(max-width:600px){.terms h2{font-size:22px;margin-bottom:4px}.terms .lead,.tsum li,.tbody p{font-size:13px}.tsum li{padding-block:6px}}
+.sar{display:inline-block;width:.9em;height:.9em;vertical-align:-.1em;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.new .sar{width:.62em;height:.62em;vertical-align:.02em;stroke-width:2.6}
+
+/* ===== الحاسبة مضغوطة على الجوال: أغلب الخيارات تبان في شاشة وحدة ===== */
+@media(max-width:600px){
+#calc{padding-block:20px}
+#calc h2{font-size:24px;margin-bottom:4px}
+#calc .lead{font-size:14px;margin-bottom:6px}
+#calc .presets{margin-top:6px;gap:6px}
+#calc .presets button{min-height:36px;padding:0 12px;font-size:13px}
+#calc .calc{margin-top:12px;gap:12px}
+#calc .panel{padding:12px;border-radius:16px}
+#calc .row{padding-block:9px}
+#calc .rh{margin-bottom:4px}
+#calc .rh h3{font-size:15px}
+#calc .rh output{font-size:16px}
+#calc .hint{font-size:13px;margin-top:3px;line-height:1.4}
+#calc .amt{font-size:14px;margin-top:3px}
+#calc input[type=range]{height:30px}
+#calc .tl{height:4px;margin-top:2px}
+#calc .scale{font-size:13px;margin-top:2px}
+#calc .opts{gap:6px}
+#calc .o3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#calc .o2{grid-template-columns:repeat(2,minmax(0,1fr))}
+#calc .opt{padding:7px 8px;gap:6px;border-radius:11px;font-size:14px;min-height:0}
+#calc .opt input{width:17px;height:17px}
+#calc .opt b{font-size:14px;line-height:1.3}
+#calc .opt small,#calc .opt em{font-size:13px;line-height:1.3}
+#calc .o3 .opt small{font-size:13px;line-height:1.25}
+#calc .dial label{min-height:30px;padding:2px 9px}
+#calc .revs{margin-top:4px}#calc .revs i{height:4px}
+#calc .stepper button,#calc .stepper input{height:38px}
+#calc .stepper button{width:38px}
+#calc .lead{font-size:13px;margin-bottom:4px;line-height:1.45}
+#calc .tl{height:4px;margin-top:2px}
+#calc .scale{margin-top:1px;line-height:1.3}
+#calc h2{font-size:22px}
+#calc .presets{margin-top:0}
+#calc .calc{margin-top:8px}
+#calc .panel{padding:10px}
+#calc .row{padding-block:6px}
+#calc .rh{margin-bottom:2px}
+#calc .rh h3{font-size:14px}
+#calc .rh output{font-size:15px}
+#calc .amt{font-size:13px;margin-top:1px}
+#calc .hint{margin-top:2px}
+#calc input[type=range]{height:28px}
+#calc .opts,#calc .vopts{gap:5px}
+#calc .opt,#calc .vopts .opt{padding:5px 8px}
+#calc .opt b{font-size:13.5px}
+#calc .stepper button,#calc .stepper input{height:36px}
+#calc .stepper button{width:36px}
+/* قوائم الصوت والمقاسات والإضافات: بطاقات صغيرة جنب بعض، والاختيار يبان بلون الإطار وعلامة صح */
+#calc .vopts{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+#calc .vopts .opt > span{display:block}
+#calc .vopts .opt em{display:block;margin-top:2px;white-space:normal}
+#calc .opt{position:relative;padding:6px 7px 6px}
+#calc .opt > span{width:100%}
+#calc .opt > input,#calc .dial input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+#calc .opt:has(> input:checked)::after{content:"✓";position:absolute;top:3px;inset-inline-end:6px;font:700 13px/1 Alexandria,sans-serif;color:var(--sun2)}
+#calc .opt b{padding-inline-end:12px;display:block}
+#calc .dial{flex-direction:column;gap:3px;margin-top:3px}
+#calc .dial label{position:relative;justify-content:center;min-height:28px;padding:2px 6px;font-size:13px}
+}
+/* ===== نوع الفيديو، حركة المدة، الأصوات ===== */
+.opt:has(> input:disabled){opacity:.4;cursor:not-allowed}
+.rh .fx{margin-inline-start:auto}
+.fx{display:inline-block;font:600 11px/1 "IBM Plex Sans Arabic",sans-serif;padding:3px 7px;border-radius:99px;white-space:nowrap;color:var(--sun2);box-shadow:inset 0 0 0 1px var(--sun);animation:wig 1.6s ease-in-out infinite}
+@keyframes wig{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.rh output{display:inline-block}
+.bump{animation:bump .28s ease-out}
+.opt.pop{animation:opop .22s ease-out}
+@keyframes opop{50%{transform:scale(.96)}}
+.new{transform-origin:right}
+@keyframes bump{40%{transform:scale(1.08)}}
+.mute{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;margin-top:10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--soft);font:500 14px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.mute.off{opacity:.7;text-decoration:line-through}
+@media(prefers-reduced-motion:reduce){.fx,.bump,.opt.pop{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* ===== تصميم القصة مع النزول ===== */
+nav{background:color-mix(in srgb,var(--hero) 88%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px)}
+.hero2{background:var(--hero);color:#fff;text-align:center;padding:clamp(28px,6vw,72px) max(5vw,16px) 0;overflow:hidden}
+.htxt{max-width:820px;margin:0 auto;opacity:calc(1 - var(--h,0)*1.4);transform:translateY(calc(var(--h,0)*-40px))}
+.hero2 h1{font-size:clamp(32px,7vw,68px);font-weight:800;margin:14px 0 12px}
+.hero2 h1 span{color:#ffd9bf}
+.hero2 p{font-size:clamp(16px,2.2vw,20px);color:#ffe9d9;max-width:46ch;margin:0 auto}
+.hero2 .cta{justify-content:center}
+.hero2 .phones{max-width:640px;margin:8px auto 0;transform:scale(calc(1 + var(--h,0)*.06));transform-origin:bottom}
+.hero2 .phone{transform-origin:bottom center}
+.hero2 .phone:nth-child(1){transform:translateX(calc(var(--h,0)*-18px)) rotate(calc(4deg - var(--h,0)*4deg))}
+.hero2 .phone:nth-child(3){transform:translateX(calc(var(--h,0)*18px)) rotate(calc(-4deg + var(--h,0)*4deg))}
+.say{padding:clamp(60px,14vw,150px) max(5vw,16px);text-align:center}
+.say p{font:800 clamp(30px,7vw,64px)/1.15 Alexandria,sans-serif;margin:0 0 .2em;color:var(--soft)}
+.say p.big{color:var(--ink)}
+.say p span{display:block;color:var(--sun2)}
+.say p:nth-child(2){transition-delay:.1s}.say p:nth-child(3){transition-delay:.2s}
+.kick{color:var(--sun2);font-weight:700;font-size:15px;margin-bottom:6px}
+.huge{font-size:clamp(30px,6.5vw,58px)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.tcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.tcard:nth-child(2){transition-delay:.12s}
+.tpic{aspect-ratio:4/3;overflow:hidden;background:#2a1a0f}
+.tpic img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.tcard.in .tpic img{transform:scale(1)}
+.tbody2{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tbody2 h3{font-size:24px}
+.tbody2 p{color:var(--soft);margin:0}
+.tbody2 ul{margin:4px 0;padding-inline-start:20px}
+.chip{align-self:flex-start;background:var(--indigo);color:light-dark(#fff,#0d1330);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600}
+.tbody2 .from{font:700 17px Alexandria,"IBM Plex Sans Arabic",sans-serif;color:var(--good)}
+.from s{color:var(--soft);font-size:14px;margin-inline:6px}
+.tbody2 .btn{margin-top:auto}
+.pin{height:400vh;height:calc(100svh * 4);position:relative;background:light-dark(#efe2cc,#120d09)}
+.stage{position:sticky;top:56px;height:calc(100vh - 56px);height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:center;padding:16px max(5vw,16px);gap:14px;overflow:hidden}
+.shead,.sgrid{max-width:1000px;width:100%;margin:0 auto}
+.sbar{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.sbar i{display:block;height:100%;width:0;background:var(--sun)}
+.sgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(16px,4vw,48px);align-items:center}
+.sphone{position:relative;aspect-ratio:9/16;height:62svh;max-height:560px;justify-self:center;border-radius:30px;background:#0e0a07;box-shadow:0 30px 60px rgba(40,10,0,.35)}
+.sp{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px);object-fit:cover;border-radius:24px;opacity:0;transform:scale(1.08);transition:opacity .7s,transform 1.2s}
+.sp.on{opacity:1;transform:scale(1)}
+.stexts{position:relative;min-height:230px}
+.st{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.st.on{opacity:1;transform:none}
+.st b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);color:#fff;font:800 20px Alexandria,sans-serif;margin-bottom:12px}
+.st h3{font-size:clamp(26px,5vw,44px);margin-bottom:10px}
+.st p{color:var(--soft);font-size:clamp(16px,2.2vw,20px);max-width:36ch}
+@media(max-width:700px){.sgrid{grid-template-columns:minmax(0,1fr);gap:14px}.sphone{height:44svh}.stexts{min-height:180px;text-align:center}.st b{margin-inline:auto;width:36px;height:36px;font-size:17px;margin-bottom:8px}.st p{margin-inline:auto;font-size:15px}.st h3{font-size:24px;margin-bottom:6px}}
+.ogrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.ocard h3{font-size:20px;margin-bottom:8px;color:var(--sun2)}
+.ocard p{font-size:15px;color:var(--soft);margin:0 0 6px}
+.ocard b{color:var(--ink)}
+.ocard:nth-child(2){transition-delay:.08s}.ocard:nth-child(3){transition-delay:.16s}.ocard:nth-child(4){transition-delay:.24s}
+.incT{font-size:22px;margin-top:34px}
+@media(max-width:900px){.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}.tcards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.ogrid{grid-template-columns:minmax(0,1fr)}}
+#f{counter-reset:st}
+#f > .row > .rh h3::before{counter-increment:st;content:counter(st);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--sun);color:#fff;font:700 13px/1 Alexandria,sans-serif;margin-inline-end:8px;vertical-align:2px}
+.pbar{position:fixed;inset-inline:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px;padding-inline-start:16px;border-radius:18px;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.18);transform:translateY(150%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pbar.show{transform:none}
+.pbar span{font-size:13px;color:var(--soft)}
+.pbar b{display:block;font:800 22px/1.1 Alexandria,sans-serif;color:var(--sun2)}
+.pbar .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(min-width:901px){.pbar{display:none}}
+@media(max-width:900px){.gal{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:58%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{scroll-snap-align:start}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.tpic img{transform:none}}
+/* ===== هوية modyalaf الجديدة: أسود وفاتح بالتناوب، خط كبير، برتقالي ذهبي ===== */
+:root{color-scheme:light;--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--soft:#6e6e73;--line:#e3e3e8;--sun:#f06a28;--sun2:#d9480f;--indigo:#1d1d1f;--hero:#000;--good:#1f8a4c}
+.dk{color-scheme:dark;--bg:#000;--card:#141416;--ink:#f5f5f7;--soft:#a1a1a6;--line:#2c2c2e;--sun2:#ff8a3d;--indigo:#f5f5f7;--good:#4cd387;background:var(--bg);color:var(--ink)}
+body{background:var(--bg)}
+h1,h2,h3{letter-spacing:-.01em}
+.grad{background:linear-gradient(90deg,#ffb067,#f06a28 55%,#e0304e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border-radius:99px;font-weight:600}
+.btn.s{background:var(--sun);color:#fff}
+.btn.w{color:#1d1d1f}
+nav{background:rgba(0,0,0,.72);-webkit-backdrop-filter:saturate(1.8) blur(18px);backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .links a{background:transparent;color:#d2d2d7}
+nav .links a:hover{background:rgba(255,255,255,.12);color:#fff}
+/* البداية: الفيديو يملا الشاشة، ومع النزول يصغر ويصير جوال */
+.hx{height:280vh;height:280svh;background:#000;color:#f5f5f7;position:relative}
+.hxs{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;--pw:min(52vw,260px);--ph:min(calc(var(--pw)*1.9),52svh);--e:0;--p:0}
+/* بدون clip-path: سفاري الآيفون يخلي الفيديو أسود معه */
+.hxv{position:absolute;top:calc(var(--e)*(100% - var(--ph) - 6%));bottom:calc(var(--e)*6%);left:calc(var(--e)*(50% - var(--pw)/2));right:calc(var(--e)*(50% - var(--pw)/2));border-radius:calc(var(--e)*34px);overflow:hidden;transform:translateZ(0);-webkit-mask-image:-webkit-radial-gradient(white,black);background:#000}
+.hxv video,.hxv img,.hxside video,.hxside img{width:100%;height:100%;object-fit:cover;display:block}
+.hxv video,.hxv img{animation:zin 2.6s cubic-bezier(.2,.7,.2,1)}
+.hxside img{animation:kb 14s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12)}}
+.st{transition:opacity .25s,transform .25s}
+.st.on{transition-delay:.25s}
+.hxv::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.25) 45%,rgba(0,0,0,.7));opacity:calc(1 - var(--e))}
+.hxring{position:absolute;left:50%;bottom:calc(6% - 7px);width:calc(var(--pw) + 14px);height:calc(var(--ph) + 14px);transform:translateX(-50%);border:7px solid #2a2a2d;border-radius:41px;opacity:calc((var(--e) - .9)*10);box-shadow:0 40px 90px rgba(240,106,40,.18);pointer-events:none}
+.hxside{position:absolute;bottom:calc(6% + 18px);width:calc(var(--pw)*.78);height:calc(var(--ph)*.78);border-radius:30px;overflow:hidden;border:6px solid #2a2a2d;background:#111;--o:clamp(0,(var(--p) - .58)*4,1);opacity:var(--o)}
+.hxside.l{left:calc(50% - var(--pw)/2 - 18px - var(--pw)*.78);transform:translateX(calc((1 - var(--o))*-50px)) rotate(calc((1 - var(--o))*-6deg))}
+.hxside.r{right:calc(50% - var(--pw)/2 - 18px - var(--pw)*.78);transform:translateX(calc((1 - var(--o))*50px)) rotate(calc((1 - var(--o))*6deg))}
+.hxt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 40px;opacity:calc(1 - var(--p)*3.2);transform:scale(calc(1 - var(--p)*.12));pointer-events:none}
+.hxk{font-size:14px;color:#d2d2d7;letter-spacing:.02em;margin-bottom:14px}
+.hxt h1{font-size:clamp(46px,13vw,120px);font-weight:800;line-height:1.05}
+.hxt .w{display:inline-block;opacity:0;transform:translateY(.4em);filter:blur(10px);animation:win 1s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d)}
+.hxsub{font-size:clamp(17px,2.6vw,24px);color:#d2d2d7;margin-top:18px;opacity:0;animation:fin 1s .95s forwards}
+.cue{position:absolute;bottom:26px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;color:#a1a1a6;opacity:0;animation:fin 1s 1.4s forwards}
+.cue i{width:2px;height:34px;border-radius:2px;background:linear-gradient(#f06a28,transparent);animation:cue 1.6s ease-in-out infinite}
+.hxt2{position:absolute;top:calc(58px + 3svh);inset-inline:16px;text-align:center;--o:clamp(0,(var(--p) - .62)*4,1);opacity:var(--o);transform:translateY(calc((1 - var(--o))*24px))}
+.hxt2 h2{font-size:clamp(28px,7vw,56px);font-weight:800}
+.hxt2 .cta{justify-content:center;margin:14px 0 0}
+.hxt2 .cta .btn{min-height:44px;padding:0 20px}
+@keyframes win{to{opacity:1;transform:none;filter:none}}
+@keyframes fin{to{opacity:1}}
+@keyframes zin{from{transform:scale(1.18)}}
+@keyframes cue{0%,100%{transform:scaleY(.4);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+/* الجمل اللي تنملي مع النزول */
+.say{padding:clamp(80px,18vw,190px) max(6vw,18px)}
+.say p{font:800 clamp(32px,8vw,72px)/1.15 Alexandria,sans-serif;margin:0 auto .5em;max-width:16ch;text-align:center;color:var(--ink);opacity:1;transform:none}
+@supports (background-clip:text) or (-webkit-background-clip:text){.say p{background:linear-gradient(to left,#f5f5f7 var(--f,0%),#3a3a3c var(--f,0%));-webkit-background-clip:text;background-clip:text;color:transparent}.say p .grad{background:none;color:inherit}}
+/* العرض */
+.offer{background:#0b0b0c;color:#f5f5f7;border-block:1px solid #1f1f22}
+.offer h2{background:linear-gradient(90deg,#ffb067,#f06a28);-webkit-background-clip:text;background-clip:text;color:transparent}
+.offer p{color:#a1a1a6;opacity:1}
+.count div{background:#1c1c1e;border:1px solid #2c2c2e}
+.count small{color:#a1a1a6}
+/* الأقسام */
+.kick{color:var(--sun2);letter-spacing:.02em}
+.huge{font-size:clamp(34px,8vw,72px);font-weight:800;line-height:1.08;margin-bottom:14px}
+.lead{font-size:clamp(17px,2.2vw,21px)}
+#types,#opts,#calc{padding-block:clamp(56px,10vw,120px)}
+.tcard{border:0;border-radius:32px;box-shadow:0 2px 30px rgba(0,0,0,.06)}
+.tbody2{padding:24px}
+.tbody2 h3{font-size:clamp(26px,4vw,34px)}
+.ocard{border:0;border-radius:26px;box-shadow:0 2px 24px rgba(0,0,0,.05)}
+.ocard h3{color:var(--ink)}
+.panel{border:0;border-radius:28px;box-shadow:0 2px 30px rgba(0,0,0,.06)}
+.pin.dk{background:#000}
+.work.dk{background:#000;border:0}
+.work .lead{color:var(--soft)}
+.work h2{font-size:clamp(34px,8vw,64px);font-weight:800}
+.sphone{background:#2a2a2d}
+.terms{background:#fff;border:0}
+footer{background:#000;color:#f5f5f7}
+footer p,.addr span{color:#a1a1a6}
+.fine{color:#6e6e73}
+@media(prefers-reduced-motion:reduce){.hx{height:100vh;height:100svh}.hxt{display:none}.hxt2{--o:1}.hxside{--o:1}.hxside img,.hxv video,.hxv img,.hxt .w,.hxsub,.cue,.cue i{animation:none;opacity:1;filter:none;transform:none}}
+.mpT{margin-top:34px;font-size:22px}
+.mp .from{font:700 17px Alexandria,"IBM Plex Sans Arabic",sans-serif;color:var(--good);margin:8px 0 4px}
+#motion .btn{margin-top:10px}
+</style>
+</head>
+<body>
+<nav>
+  <b>modyalaf</b>
+  <div class="links">
+    <a href="#types">الأنواع</a>
+    <a href="#calc">احسب سعرك</a>
+    <a href="#work">شغلنا</a>
+    <a href="#faq">الأسئلة</a>
+    <a href="#contact">تواصل</a>
+  </div>
+</nav>
+
+<section class="hx" id="top" aria-label="البداية">
+  <div class="hxs">
+    <div class="hxv"><video class="hv" src="p02-v.mp4" poster="p02.jpg" data-fb="p02-fb.webp" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+    <div class="hxring" aria-hidden="true"></div>
+    <div class="hxside l" aria-hidden="true"><img src="p05.jpg" alt="" decoding="async"></div>
+    <div class="hxside r" aria-hidden="true"><video class="hv" src="hero-v.mp4" poster="hero.jpg" data-fb="hero-fb.webp" muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" tabindex="-1"></video></div>
+    <div class="hxt">
+      <p class="hxk">modyalaf · إعلانات بالذكاء الاصطناعي</p>
+      <h1><span class="w" style="--d:.15s">هذا</span> <span class="w" style="--d:.3s">المشهد</span><br><span class="w grad" style="--d:.5s">ما</span> <span class="w grad" style="--d:.65s">اتصوّر.</span></h1>
+      <p class="hxsub">ولا فيه كاميرا، ولا ممثلين. كله ذكاء اصطناعي.</p>
+      <p class="cue" aria-hidden="true"><span>انزل</span><i></i></p>
+    </div>
+    <div class="hxt2">
+      <h2>إعلانك الجاي،<br><span class="grad">جاهز لجوال زبونك.</span></h2>
+      <div class="cta"><a class="btn s" href="#calc">احسب سعرك</a><a class="btn o" href="#types">شوف الأنواع</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band offer" id="offer">
+  <div class="wrap">
+    <div>
+      <h2 id="offerTitle">عرض خاص: خصم 47% على الإنتاج</h2>
+      <p id="offerText">ساري لين الجمعة 25 ديسمبر الساعة 11:59 مساءً بتوقيت الرياض. الخصم ينطبق على كل الطلبات اللي يوصل عربونها قبل نهاية العرض.</p>
+    </div>
+    <div class="count" id="count" aria-live="polite">
+      <div><b id="cd">0</b><small>يوم</small></div>
+      <div><b id="ch">0</b><small>ساعة</small></div>
+      <div><b id="cm">0</b><small>دقيقة</small></div>
+      <div><b id="cs">0</b><small>ثانية</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="say dk">
+  <p>كل مشهد تشوفه هنا ما اتصوّر.</p>
+  <p>لا كاميرا، ولا ممثلين، ولا موقع تصوير.</p>
+  <p>فكرة، وذكاء اصطناعي، <span class="grad">وفريق يعرف وش يسوي.</span></p>
+</section>
+
+<section class="band work dk" id="work">
+  <div class="wrap">
+    <h2>من شغلنا</h2>
+    <p class="lead">نسوي أكثر من نوع: إعلانات بمشاهد واقعية في مكتبة الأعمال، وموشن قرافيكس يشرح فكرتك برسومات متحركة، تلقاه آخر الصفحة.</p>
+    <div class="kind" id="library"><h3>مكتبة الأعمال</h3><span>لقطات قصيرة</span></div>
+    <p class="lead">لقطات من 5 إلى 7 ثواني من مشاريع مختلفة سويناها كاملة بالذكاء الاصطناعي: المكان والشخصيات والإضاءة، بدون تصوير. تشتغل لحالها، واضغط زر الصوت على أي لقطة عشان تسمعها.</p>
+    <div class="gal" id="lib">
+      <figure><img class="clip" src="p01.jpg" data-anim="p01.webp" alt="حارة الطيبين" decoding="async" data-a="p01.mp3"><figcaption><b>حارة الطيبين</b><small>مشهد جماعي بالليل</small></figcaption></figure>
+      <figure><img class="clip" src="p02.jpg" data-anim="p02.webp" alt="الجمل يوقف" decoding="async" data-a="p02.mp3"><figcaption><b>الجمل يوقف</b><small>حركة وغبار حقيقي</small></figcaption></figure>
+      <figure><img class="clip" src="p03.jpg" data-anim="p03.webp" alt="راعي الإبل" decoding="async" data-a="p03.mp3"><figcaption><b>راعي الإبل</b><small>المراح وقت الغروب</small></figcaption></figure>
+      <figure><img class="clip" src="p04.jpg" data-anim="p04.webp" alt="شبة النار" decoding="async" data-a="p04.mp3"><figcaption><b>شبة النار</b><small>قهوة البر</small></figcaption></figure>
+      <figure><img class="clip" src="p05.jpg" data-anim="p05.webp" alt="ركوب الهجن" decoding="async" data-a="p05.mp3"><figcaption><b>ركوب الهجن</b><small>وقت المغرب</small></figcaption></figure>
+      <figure><img class="clip" src="p06.jpg" data-anim="p06.webp" alt="صورة من الماضي" decoding="async" data-a="p06.mp3"><figcaption><b>صورة من الماضي</b><small>حكاية قديمة</small></figcaption></figure>
+      <figure><img class="clip" src="p07.jpg" data-anim="p07.webp" alt="حليب الإبل" decoding="async" data-a="p07.mp3"><figcaption><b>حليب الإبل</b><small>مع الجمل</small></figcaption></figure>
+      <figure><img class="clip" src="p08.jpg" data-anim="p08.webp" alt="بين الجمال" decoding="async" data-a="p08.mp3"><figcaption><b>بين الجمال</b><small>البنت وراعي الإبل</small></figcaption></figure>
+      <figure><img class="clip" src="p09.jpg" data-anim="p09.webp" alt="ركضة للجمال" decoding="async" data-a="p09.mp3"><figcaption><b>ركضة للجمال</b><small>كاميرا تلحق</small></figcaption></figure>
+      <figure><img class="clip" src="p10.jpg" data-anim="p10.webp" alt="الجمل واقف" decoding="async" data-a="p10.mp3"><figcaption><b>الجمل واقف</b><small>مشهد واسع</small></figcaption></figure>
+      <figure><img class="clip" src="p11.jpg" data-anim="p11.webp" alt="مجلس بيت الشعر" decoding="async" data-a="p11.mp3"><figcaption><b>مجلس بيت الشعر</b><small>شخصيات واقعية</small></figcaption></figure>
+      <figure><img class="clip" src="p13.jpg" data-anim="p13.webp" alt="قبل الركوب" decoding="async" data-a="p13.mp3"><figcaption><b>قبل الركوب</b><small>العصر في البر</small></figcaption></figure>
+      <figure><img class="clip" src="p12.jpg" data-anim="p12.webp" alt="مخيم في الليل" decoding="async" data-a="p12.mp3"><figcaption><b>مخيم في الليل</b><small>إضاءة النار والفوانيس</small></figcaption></figure>
+      <figure><img class="clip" src="w3.jpg" data-anim="w3.webp" alt="شخصية واقعية" decoding="async" data-a="w3.mp3"><figcaption><b>شخصية واقعية</b><small>في وسط الصحراء</small></figcaption></figure>
+      <figure class="empty">مكان إعلانك الجاي</figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="types">
+  <div class="wrap">
+    <p class="kick rv">اختر نوعك</p>
+    <h2 class="huge rv">نوعين.<br><span class="grad">وكل واحد له قصته.</span></h2>
+    <p class="lead rv">عندنا نوعين، وكل نوع له مدته وطريقته.</p>
+    <div class="tcards">
+      <article class="tcard rv">
+        <div class="tpic"><img src="p07.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="tbody2">
+          <span class="chip">أقل من 30 ثانية</span>
+          <h3>فيديو لمنتجاتك</h3>
+          <p>مقطع قصير يعرض منتجك أو محلك بمشاهد واقعية وموسيقى، ومعه تعليق صوتي لو تبي.</p>
+          <ul><li>من 5 إلى 25 ثانية</li><li>بدون صوت أو تعليق صوتي سعودي أو فصحى</li><li>مثالي للستوري والريلز</li></ul>
+          <p class="from" id="from0"></p>
+          <button type="button" class="btn s pick" data-type="0">احسب سعر فيديو منتج</button>
+        </div>
+      </article>
+      <article class="tcard rv">
+        <div class="tpic"><img src="p10.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 3%"></div>
+        <div class="tbody2">
+          <span class="chip">من 50 ثانية وفوق</span>
+          <h3>قصة لمنتجك وشخصية تتكلم</h3>
+          <p>قصة كاملة لها بداية ونهاية، فيها شخصية تتكلم بصوت وحركة شفايف مطابقة، ومنتجك هو البطل.</p>
+          <ul><li>من 50 إلى 120 ثانية</li><li>شخصية تتكلم بحركة شفايف مطابقة</li><li>تشد المشاهد لين آخر ثانية</li></ul>
+          <p class="from" id="from1"></p>
+          <button type="button" class="btn s pick" data-type="1">احسب سعر القصة</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pin dk" id="how" aria-label="كيف نشتغل">
+  <div class="stage">
+    <div class="shead"><p class="kick">كيف نشتغل</p><div class="sbar"><i id="sbar"></i></div></div>
+    <div class="sgrid">
+      <div class="sphone" aria-hidden="true">
+        <img class="sp on" src="p01.jpg" alt="" decoding="async">
+        <img class="sp" src="p06.jpg" alt="" decoding="async">
+        <img class="sp" src="p13.jpg" alt="" decoding="async">
+        <img class="sp" src="p12.jpg" alt="" decoding="async">
+      </div>
+      <div class="stexts">
+        <div class="st on"><b>1</b><h3>ترسل لنا فكرتك</h3><p>المنتج أو المحل، وش تبي توصل، وصور أو شعار لو عندك. رسالة وحدة تكفي.</p></div>
+        <div class="st"><b>2</b><h3>نكتب لك السيناريو</h3><p>نص الإعلان والمشاهد بالترتيب، وتوافق عليه قبل ما نبدأ أي إنتاج.</p></div>
+        <div class="st"><b>3</b><h3>نولّد المشاهد ونركّب الصوت</h3><p>الأماكن والشخصيات والإضاءة كلها بالذكاء الاصطناعي، مع تعليق صوتي ومونتاج وموسيقى.</p></div>
+        <div class="st"><b>4</b><h3>تستلم وتعدّل</h3><p>تشوف النسخة الأولى، وأول جولة تعديل مجانية وتشمل كل المشاهد.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="opts">
+  <div class="wrap">
+    <p class="kick rv">الخيارات بكلمتين</p>
+    <h2 class="huge rv">كل خيار،<br><span class="grad">وش يعني وبكم.</span></h2>
+    <p class="lead rv">قبل الحاسبة، هذي الخيارات اللي بتشوفها فيها، وش يفرق كل واحد.</p>
+    <div class="ogrid">
+      <div class="ocard rv"><h3>الصوت</h3><p><b>بدون تعليق:</b> موسيقى ومؤثرات فقط.</p><p><b>تعليق صوتي:</b> سعودي أو فصحى، <span data-o="v1"></span> للثانية.</p><p><b>شخصية تتكلم:</b> مع حركة شفايف، <span data-o="v2"></span> للثانية، وتجي مع القصة.</p></div>
+      <div class="ocard rv"><h3>التعديلات</h3><p><b>أول جولة مجانية</b> وتشمل كل المشاهد.</p><p>بعدها التعديل ينحسب على طول المشهد: <span data-o="rev"></span> لكل ثانية.</p></div>
+      <div class="ocard rv"><h3>المقاس</h3><p>عمودي 9:16، أو مربع 1:1، أو عرضي 16:9.</p><p><b>كلها بدون إضافة.</b></p></div>
+      <div class="ocard rv"><h3>الإضافات</h3><p><b>زيارة تصوير:</b> نصوّر محلك أو منتجك الحقيقي، <span data-o="visit"></span> مرة وحدة وخارج الخصم.</p><p><b>تسليم مستعجل:</b> خلال 48 ساعة، +<span data-o="rush"></span>%.</p></div>
+    </div>
+    <h3 class="incT rv">وكل فيديو يجيك كامل</h3>
+    <ul class="inc">
+      <li class="rv">سيناريو وفكرة إعلانية</li>
+      <li class="rv">مشاهد واقعية بالذكاء الاصطناعي</li>
+      <li class="rv">مونتاج وموسيقى ومؤثرات</li>
+      <li class="rv">نصوص وعناوين على الشاشة</li>
+      <li class="rv">شعارك ورقم التواصل في النهاية</li>
+      <li class="rv">ملف بجودة عالية جاهز للنشر</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="calc">
+  <div class="wrap">
+    <p class="kick rv">احسب سعرك</p>
+    <h2 class="huge rv">سبع خطوات، وتعرف سعرك.</h2>
+    <p class="lead rv">كل خطوة تشرح نفسها، والسعر يتحدث معك لحظة بلحظة. هذا سعر تقديري واضح، والسعر النهائي نثبته معك في الرسائل.</p>
+    <button type="button" class="mute" id="mute">أصوات الحاسبة: شغالة</button>
+
+    <div class="calc">
+      <form class="panel" id="f" onsubmit="return false">
+        <div class="row">
+          <div class="rh"><h3>نوع الفيديو</h3><output id="typeOut"></output></div>
+          <div class="opts o2">
+            <label class="opt"><input type="radio" name="type" id="t0" value="0" checked><span><b>فيديو لمنتجاتك</b><small>أقل من 30 ثانية، يعرض منتجك بموسيقى أو تعليق صوتي</small></span></label>
+            <label class="opt"><input type="radio" name="type" id="t1" value="1"><span><b>قصة لمنتجك وشخصية تتكلم</b><small>من 50 ثانية وفوق، قصة كاملة وشخصية تتكلم بحركة شفايف</small></span></label>
+          </div>
+          <p class="hint">اختر النوع، والمدة تتضبط له لحالها.</p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>مدة الفيديو</h3><span class="fx" id="secFx" aria-hidden="true">اسحب ⟷</span><output id="secOut">20 ثانية</output></div>
+          <input type="range" id="sec" min="5" max="25" step="5" value="20" aria-label="مدة الفيديو بالثواني">
+          <div class="tl" id="tl" aria-hidden="true"></div>
+          <div class="scale" id="scale"></div>
+          <p class="hint" id="secHint"></p>
+          <p class="amt" id="secAmt"></p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>الصوت</h3><output id="voiceOut"></output></div>
+          <div class="opts vopts">
+            <label class="opt"><input type="radio" name="voice" id="v0" value="0"><span><b>بدون تعليق صوتي</b><small>موسيقى ومؤثرات فقط</small><em id="v0p"></em></span></label>
+            <div class="opt" id="v1box"><input type="radio" name="voice" id="v1" value="1" checked aria-labelledby="v1t"><span><b id="v1t">تعليق صوتي</b><span class="dial" role="radiogroup" aria-label="لغة التعليق الصوتي"><label><input type="radio" name="dial" id="dsa" value="بلهجة سعودية" checked>لهجة سعودية</label><label><input type="radio" name="dial" id="dfu" value="بالعربي الفصحى">عربي فصحى</label></span><em id="v1p"></em></span></div>
+            <label class="opt"><input type="radio" name="voice" id="v2" value="2"><span><b>شخصية تتكلم</b><small>صوت مع حركة شفايف مطابقة</small><em id="v2p"></em></span></label>
+          </div>
+          <p class="hint" id="voiceHint"></p>
+          <p class="amt" id="voiceAmt"></p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>جولات التعديل</h3><output id="revOut"></output></div>
+          <input type="range" id="rev" min="1" max="6" step="1" value="1" aria-label="عدد جولات التعديل">
+          <div class="revs" id="revs" aria-hidden="true"></div>
+          <p class="hint" id="revHint"></p>
+          <div id="rsBox" hidden>
+            <div class="rh" style="margin-top:8px"><h3>طول المشاهد اللي تتعدل في كل جولة زيادة</h3><output id="rsOut"></output></div>
+            <input type="range" id="rsec" min="1" max="30" step="1" value="5" aria-label="طول المشاهد اللي تتعدل بالثواني">
+          </div>
+          <p class="amt" id="revAmt"></p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>المقاس</h3><output id="fmtOut"></output></div>
+          <div class="opts o3">
+            <label class="opt"><input type="radio" name="fmt" id="f916" checked><span><b>عمودي 9:16</b><small>تيك توك، ريلز، سناب</small></span></label>
+            <label class="opt"><input type="radio" name="fmt" id="f11"><span><b>مربع 1:1</b><small>منشور إنستقرام</small></span></label>
+            <label class="opt"><input type="radio" name="fmt" id="f169"><span><b>عرضي 16:9</b><small>يوتيوب وشاشات المحل</small></span></label>
+          </div>
+          <p class="hint fmtHint">اختر مقاس واحد للفيديو.</p>
+          <p class="amt" id="fmtAmt"></p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>إضافات</h3></div>
+          <div class="opts o2">
+            <label class="opt"><input type="checkbox" id="visit"><span><b>زيارة للتصوير</b><small id="visitSm"></small></span></label>
+            <label class="opt"><input type="checkbox" id="rush"><span><b>تسليم مستعجل</b><small id="rushSm"></small><em id="rushP"></em></span></label>
+          </div>
+          <p class="hint">الزيارة نصوّر فيها محلك أو منتجك الحقيقي وندمجه بالمشاهد، والمستعجل نسلمك خلال 48 ساعة.</p>
+          <p class="amt" id="addAmt"></p>
+        </div>
+
+        <div class="row">
+          <div class="rh"><h3>عدد الفيديوهات</h3><output id="qtyOut"></output></div>
+          <div class="stepper">
+            <button type="button" id="qm" aria-label="أنقص">−</button>
+            <input type="number" id="qty" min="1" max="30" value="1" inputmode="numeric" aria-label="عدد الفيديوهات">
+            <button type="button" id="qp" aria-label="زِد">+</button>
+          </div>
+          <p class="hint" id="qtyHint"></p>
+          <p class="amt" id="qtyAmt"></p>
+        </div>
+      </form>
+
+      <aside class="panel sum" id="sum" aria-live="polite">
+        <h3>ملخص طلبك</h3>
+        <ul class="lines" id="lines"></ul>
+        <div class="total">
+          <div class="old" id="old"></div>
+          <div class="new" id="tot"></div>
+          <span class="save" id="save"></span>
+        </div>
+        <p class="meta" id="meta"></p>
+        <label class="agree" id="agreeBox"><input type="checkbox" id="agree"><span>اطلعت على <a href="#terms">الشروط والأحكام</a> وأوافق عليها</span></label>
+        <button class="btn s" type="button" id="copy" aria-disabled="true">انسخ ملخص طلبي</button>
+        <a rel="noopener noreferrer" class="btn i" id="dm" href="https://ig.me/m/modyalaf" aria-disabled="true">أرسله لنا على الإنستقرام</a>
+        <p class="note" id="note">حدد الموافقة على الشروط أول، بعدها انسخ الملخص والصقه في الرسالة.</p>
+        <textarea id="sumtxt" tabindex="-1" aria-hidden="true" readonly></textarea>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band terms" id="terms">
+  <div class="wrap">
+    <h2>الشروط والأحكام</h2>
+    <p class="lead">كتبناها بوضوح عشان نكون متفقين من البداية ويكون حق الطرفين محفوظ. إرسال طلبك ودفع العربون يعني إنك قرأتها ووافقت عليها.</p>
+    <ol class="tsum">
+      <li><b>الدفع:</b> عربون 50% قبل ما نبدأ، وما نبدأ أي شغل قبل وصوله. الباقي قبل استلام الملف النهائي.</li>
+      <li><b>السيناريو:</b> توافق عليه كتابيًا قبل الإنتاج. تغيير الفكرة أو النص بعد الموافقة يعتبر طلب جديد بسعر جديد.</li>
+      <li><b>التعديلات:</b> جولات التعديل المشمولة هي العدد المكتوب في طلبك وتشمل كل المشاهد. بعدها التعديل ينحسب على طول المشهد: كل ثانية تتعدل بـ <span data-t="rev"></span>، مو سعر واحد على الفيديو كامل.</li>
+      <li><b>التسليم:</b> المدة تبدأ بعد العربون واستلام كل المواد واعتماد السيناريو، وأي تأخير من جهتك يوقف العداد.</li>
+      <li><b>الاسترجاع:</b> ما فيه استرجاع بعد ما يبدأ الشغل، ولا بعد التسليم.</li>
+      <li><b>الذكاء الاصطناعي:</b> النتيجة واقعية لكن ممكن تختلف شوي عن تخيلك، والوجوه والكتابة والشعارات داخل المشهد لها حدود.</li>
+      <li><b>الحقوق:</b> أنت مسؤول عن حقوق الشعار والصور والموسيقى اللي ترسلها، ونقدر نعرض الفيديو في أعمالنا إلا لو اتفقنا غير كذا. ونشره في حساباتنا مو التزام علينا، ننشره بس إذا وافقنا على هذا.</li>
+      <li><b>العرض والزيارة:</b> خصم العرض للطلبات اللي يوصل عربونها قبل نهايته، والزيارة خارج الخصم وما تسترجع.</li>
+    </ol>
+    <details class="tfull">
+      <summary>اقرأ الشروط كاملة</summary>
+      <div class="tbody">
+        <h3>1. وش يشمل السعر</h3>
+        <p>كل اللي في قائمة «كل فيديو يشمل» حسب الخيارات المكتوبة في طلبك. ما يشمل: موسيقى مرخصة مدفوعة أو معلق صوتي بشري، تصوير غير زيارة التصوير، نشر الفيديو أو إدارة الإعلانات الممولة، ترجمة للغة ثانية، أو نسخ ومقاسات زيادة غير المكتوبة في الطلب.</p>
+        <h3>2. السعر المعتمد</h3>
+        <p>سعر الحاسبة تقديري. السعر المعتمد هو اللي نثبته معك كتابيًا في الرسائل قبل البدء، وما يتغير بعد دفع العربون.</p>
+        <h3>3. الدفع</h3>
+        <p>عربون 50% من السعر المعتمد قبل البدء، وما نبدأ أي شغل حتى كتابة السيناريو قبل وصوله. نرسل لك نسخة معاينة، وبعد موافقتك تدفع الباقي وتستلم الملف النهائي بجودة كاملة وبدون علامة. الفيديو ما يُنشر ولا يُستخدم قبل سداد كامل المبلغ.</p>
+        <h3>4. اعتماد السيناريو</h3>
+        <p>نرسل لك السيناريو والفكرة، وتوافق عليه برسالة واضحة مثل «موافق». بعد الموافقة تعتبر الفكرة والنص والمشاهد معتمدة، ونبدأ الإنتاج عليها.</p>
+        <h3>5. التعديلات</h3>
+        <p>جولة التعديل = ملاحظاتك كلها مجمعة في رسالة وحدة على نسخة وحدة. أي ملاحظة توصل بعد ما نبدأ الجولة تنحسب جولة جديدة.</p>
+        <p><b>يعتبر تعديل:</b> تغيير كلمة أو جملة في النص اللي على الشاشة، تبديل لقطة بلقطة مشابهة، تغيير الموسيقى، ضبط التوقيت أو الألوان، تصحيح معلومة أو رقم.</p>
+        <p><b>يعتبر طلب جديد بسعر جديد:</b> تغيير الفكرة أو السيناريو بعد اعتماده، تغيير الصوت أو الشخصية بعد التنفيذ، تغيير المدة أو إضافة مشاهد جديدة، أو منتج أو فرع ثاني.</p>
+        <p>الجولات المشمولة هي العدد المكتوب في طلبك، وتشمل كل المشاهد. بعد الجولات المشمولة، سعر التعديل يكون على كل مشهد بروحه وليس على الفيديو كامل: كل ثانية من المشهد اللي يتعدل في جولة زيادة بـ <span data-t="rev"></span>، فلو عدّلت مشهدين طولهم 4 و6 ثواني في نفس الجولة ينحسب 10 ثواني. لو ما وصلتنا ملاحظات خلال 7 أيام من إرسال النسخة، يعتبر الفيديو معتمد ومستلم.</p>
+        <h3>6. التسليم والمواعيد</h3>
+        <p>مدة التسليم تبدأ بعد اكتمال الثلاثة: وصول العربون، استلام كل المواد (الشعار، الصور، المعلومات، أرقام التواصل)، واعتماد السيناريو. أي تأخير من جهتك في الرد أو المواد يوقف العداد ويتأخر التسليم بنفس المدة. التسليم المستعجل يبدأ بنفس الطريقة. لو توقف الطلب من جهتك أكثر من 30 يوم، يعتبر منتهي والعربون ما يسترجع، والرجوع له يكون بسعر وموعد جديد.</p>
+        <h3>7. الإلغاء والاسترجاع</h3>
+        <p>لو ألغيت قبل ما نبدأ أي شغل، نرجع لك العربون كامل. بعد ما يبدأ الشغل (السيناريو أو الإنتاج) العربون ما يسترجع. بعد التسليم ما فيه أي استرجاع.</p>
+        <h3>8. حدود الذكاء الاصطناعي</h3>
+        <p>المشاهد مولدة بالذكاء الاصطناعي، فممكن تطلع بعض التفاصيل مختلفة شوي عن تخيلك، وهذا ما يعتبر خطأ ولا سبب للاسترجاع. وجوه أشخاص حقيقيين محددين، والكتابة داخل المشهد، وشعارات المنتجات داخل المشهد ممكن ما تطلع مطابقة 100%، عشان كذا نضيف النصوص وشعارك الرسمي بالمونتاج فوق الفيديو. ولو تبي منتجك يطلع مطابق بالضبط، يحتاج صور واضحة منك أو زيارة تصوير.</p>
+        <h3>9. المحتوى والحقوق</h3>
+        <p>أنت مسؤول إن عندك حق استخدام كل شي ترسله لنا: الشعار، الصور، الموسيقى، الأسماء، والأشخاص اللي يظهرون. وأنت مسؤول عن صحة المعلومات والأسعار والعروض المكتوبة في إعلانك والتزامها بالأنظمة. نعتذر عن أي محتوى مخالف للأنظمة أو الذوق العام، أو يستخدم شخص حقيقي بدون إذنه.</p>
+        <h3>10. الملكية والاستخدام</h3>
+        <p>بعد سداد كامل المبلغ، يصير لك حق استخدام الفيديو لمشروعك بدون حدود: حساباتك، الإعلانات الممولة، وشاشات المحل. نحتفظ بحق عرض الفيديو في حساباتنا ومعرض أعمالنا، إلا لو طلبت غير كذا كتابيًا قبل البدء. ونشر الفيديو في حساباتنا مو شرط ولا التزام علينا تجاهك، وما ننشره إلا بعد موافقتنا، فطلب الفيديو ما يعني إننا بننشره عندنا. ملفات المشروع والمشاهد الخام ما تنسلم إلا باتفاق وسعر منفصل.</p>
+        <h3>11. زيارة التصوير</h3>
+        <p>مبلغ ثابت <span data-t="visit"></span> يندفع مقدّم، ما يشمله أي خصم، وما يسترجع بعد تحديد الموعد. تغيير الموعد يكون قبله بـ 24 ساعة على الأقل، وإلا تنحسب زيارة جديدة.</p>
+        <h3>12. العرض والأسعار</h3>
+        <p>خصم العرض ينطبق على الطلبات اللي يوصل عربونها قبل <span data-t="end"></span> بتوقيت الرياض. الأسعار ممكن تتغير بعد العرض أو في أي وقت، والسعر المثبت لطلبك ما يتغير بعد دفع العربون.</p>
+        <h3>13. الاتفاق مكتوب</h3>
+        <p>كل اتفاق بيننا يكون مكتوب في الرسائل، وأي شي ما انكتب ما يعتبر جزء من الاتفاق. ملخص الطلب اللي ترسله لنا فيه موافقتك على هذي الشروط مع التاريخ.</p>
+        <p class="tver">نسخة الشروط: <span id="tVer"></span></p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>أسئلة تتكرر</h2>
+    <details><summary>وش الفرق بين جولة التعديل والطلب الجديد؟</summary><p>جولة التعديل يعني تجمع ملاحظاتك على النسخة ونعدّلها مرة وحدة، مثل تغيير نص أو لقطة أو الموسيقى. تغيير الفكرة كاملة يعتبر فيديو جديد.</p></details>
+    <details><summary>متى أستلم الفيديو؟</summary><p id="faqDel"></p></details>
+    <details><summary>أقدر أستخدم الفيديو في إعلانات ممولة؟</summary><p>إيه، الفيديو لك تنشره في حساباتك وتسوي عليه إعلان ممول في تيك توك وإنستقرام وسناب.</p></details>
+    <details><summary>ليش أحتاج زيارة تصوير؟</summary><p>الزيارة اختيارية. تفيد لو تبي محلك أو منتجك الحقيقي يظهر في الإعلان، نصوّره وندمجه مع المشاهد المولدة.</p></details>
+    <details><summary>كيف الدفع؟</summary><p>نصف المبلغ عربون قبل ما نبدأ، والباقي قبل استلام الملف النهائي. نثبت السعر النهائي في الرسائل قبل ما نبدأ، والتفاصيل في الشروط والأحكام.</p></details>
+    <details><summary>عندي فروع كثيرة، فيه سعر خاص؟</summary><p>إيه، الحاسبة تعطيك خصم تلقائي كل ما زاد عدد الفيديوهات، وللطلبات الكبيرة راسلنا ونتفق.</p></details>
+  </div>
+</section>
+
+<section class="band work dk" id="motion">
+  <div class="wrap">
+    <div class="kind"><h3>موشن قرافيكس</h3><span>رسومات متحركة</span></div>
+    <p class="lead">نشرح الفكرة برسومات وأرقام تتحرك مع تعليق صوتي، لحالها أو فوق مشاهد واقعية. كل اللقطات فيها صوت، اضغط زر الصوت عشان تسمعها.</p>
+    <div class="gal" id="mg">
+      <figure><img class="clip" src="g-tires.jpg" data-anim="g-tires.webp" alt="غرزتي بالبر؟" decoding="async" data-a="g-tires.mp3"><figcaption><b>غرزتي بالبر؟</b><small>موشن فوق مشهد واقعي</small></figcaption></figure>
+      <figure><img class="clip" src="g-21.jpg" data-anim="g-21.webp" alt="أقصر نهار بالسنة" decoding="async" data-a="g-21.mp3"><figcaption><b>أقصر نهار بالسنة</b><small>موشن فوق مشهد واقعي</small></figcaption></figure>
+      <figure><img class="clip" src="g-psi.jpg" data-anim="g-psi.webp" alt="خففي الهوا لين 16" decoding="async" data-a="g-psi.mp3"><figcaption><b>خففي الهوا لين 16</b><small>ساعة ضغط تتحرك مع الكلام</small></figcaption></figure>
+      <figure><img class="clip" src="g-fire.jpg" data-anim="g-fire.webp" alt="المربعانية والكشتة" decoding="async" data-a="g-fire.mp3"><figcaption><b>المربعانية والكشتة</b><small>تعليق صوتي فوق التصوير</small></figcaption></figure>
+      <figure><img class="clip" src="mg-r1.jpg" data-anim="mg-r1.webp" alt="ليش شوارع الرياض مربعات؟" decoding="async" data-a="mg-r1.mp3"><figcaption><b>ليش شوارع الرياض مربعات؟</b><small>سؤال يشد من أول ثانية</small></figcaption></figure>
+      <figure><img class="clip" src="mg-r3.jpg" data-anim="mg-r3.webp" alt="مترو الرياض" decoding="async" data-a="mg-r3.mp3"><figcaption><b>مترو الرياض</b><small>خريطة تتحرك مع الصوت</small></figcaption></figure>
+      <figure><img class="clip" src="mg-n1.jpg" data-anim="mg-n1.webp" alt="ملكة جمال الإبل" decoding="async" data-a="mg-n1.mp3"><figcaption><b>ملكة جمال الإبل</b><small>قصة بالرسوم مع تعليق صوتي</small></figcaption></figure>
+      <figure><img class="clip" src="mg-n2.jpg" data-anim="mg-n2.webp" alt="اللجنة الطبية" decoding="async" data-a="mg-n2.mp3"><figcaption><b>اللجنة الطبية</b><small>شخصيات كرتونية تتكلم</small></figcaption></figure>
+      <figure><img class="clip" src="mg-m1.jpg" data-anim="mg-m1.webp" alt="دخول المربعانية" decoding="async" data-a="mg-m1.mp3"><figcaption><b>دخول المربعانية</b><small>معلومة الشتاء بالرسوم</small></figcaption></figure>
+      <figure><img class="clip" src="mg-m2.jpg" data-anim="mg-m2.webp" alt="نجوم المربعانية" decoding="async" data-a="mg-m2.mp3"><figcaption><b>نجوم المربعانية</b><small>أرقام تتحرك مع الصوت</small></figcaption></figure>
+      <figure><img class="clip" src="mg-x1.jpg" data-anim="mg-x1.webp" alt="عن إيش بحث السعوديين؟" decoding="async" data-a="mg-x1.mp3"><figcaption><b>عن إيش بحث السعوديين؟</b><small>إنفوقرافيك بصوت</small></figcaption></figure>
+      <figure><img class="clip" src="mg-x2.jpg" data-anim="mg-x2.webp" alt="المنصات الرقمية وترند 67" decoding="async" data-a="mg-x2.mp3"><figcaption><b>المنصات الرقمية وترند 67</b><small>ترتيب متحرك</small></figcaption></figure>
+      <figure><img class="clip" src="w-vitd.jpg" data-anim="w-vitd.webp" alt="نقص فيتامين د" decoding="async" data-a="w-vitd.mp3"><figcaption><b>نقص فيتامين د</b><small>ببلد كله شمس</small></figcaption></figure>
+      <figure><img class="clip" src="w-bill.jpg" data-anim="w-bill.webp" alt="فاتورة الكهربا 2027" decoding="async" data-a="w-bill.mp3"><figcaption><b>فاتورة الكهربا 2027</b><small>أرقام تتحرك مع الصوت</small></figcaption></figure>
+      <figure><img class="clip" src="w-meteors.jpg" data-anim="w-meteors.webp" alt="شهب الرباعيات" decoding="async" data-a="w-meteors.mp3"><figcaption><b>شهب الرباعيات</b><small>سما ليل وحدث فلكي</small></figcaption></figure>
+      <figure><img class="clip" src="w-iron.jpg" data-anim="w-iron.webp" alt="نقص الحديد" decoding="async" data-a="w-iron.mp3"><figcaption><b>نقص الحديد</b><small>علامات بالرسم</small></figcaption></figure>
+      <figure><img class="clip" src="w-battery.jpg" data-anim="w-battery.webp" alt="صحة بطارية اللابتوب" decoding="async" data-a="w-battery.mp3"><figcaption><b>صحة بطارية اللابتوب</b><small>خطوات على الشاشة</small></figcaption></figure>
+      <figure><img class="clip" src="w-valleys.jpg" data-anim="w-valleys.webp" alt="قطع الأودية" decoding="async" data-a="w-valleys.mp3"><figcaption><b>قطع الأودية</b><small>مشهد مرسوم بالكامل</small></figcaption></figure>
+      <figure><img class="clip" src="w-skin.jpg" data-anim="w-skin.webp" alt="نشفة البشرة بالشتا" decoding="async" data-a="w-skin.mp3"><figcaption><b>نشفة البشرة بالشتا</b><small>نصايح بالأيقونات</small></figcaption></figure>
+      <figure><img class="clip" src="w-co.jpg" data-anim="w-co.webp" alt="أول أكسيد الكربون" decoding="async" data-a="w-co.mp3"><figcaption><b>أول أكسيد الكربون</b><small>توعية للمخيمات</small></figcaption></figure>
+    </div>
+    <h3 class="mpT">أسعار الموشن قرافيكس</h3>
+    <div class="ogrid mp">
+      <div class="ocard"><h3>لقطة قصيرة</h3><p>من 10 إلى 20 ثانية، نصوص وأرقام تتحرك مع موسيقى.</p><p class="from">من <span data-mp="60"></span></p></div>
+      <div class="ocard"><h3>شرح بتعليق صوتي</h3><p>من 20 إلى 35 ثانية، بصوت سعودي أو فصحى.</p><p class="from">من <span data-mp="200"></span></p><p>والـ 25 ثانية بـ <span data-mp="250"></span>.</p></div>
+      <div class="ocard"><h3>قصة كاملة</h3><p>من 45 إلى 60 ثانية، بمشاهد وشخصيات مرسومة.</p><p class="from">من <span data-mp="450"></span></p></div>
+      <div class="ocard"><h3>الإضافات</h3><p><b>موشن فوق مقطعك:</b> +<span data-mp="79"></span> للفيديو.</p><p><b>التعديل:</b> أول جولة مجانية، وكل جولة زيادة <span data-mp="39"></span>.</p><p><b>تسليم مستعجل:</b> +25%.</p></div>
+    </div>
+    <p class="lead">وكل ما زاد العدد يزيد الخصم: 10% من 3 فيديوهات، و15% من 5.</p>
+    <a class="btn s" rel="noopener noreferrer" href="https://ig.me/m/modyalaf">اطلب موشن على الإنستقرام</a>
+  </div>
+</section>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>جاهز نبدأ إعلانك؟</h2>
+      <p>انسخ ملخص طلبك من الحاسبة وأرسله لنا، أو راسلنا مباشرة بفكرتك.</p>
+      <div class="addr">
+        <svg viewBox="0 0 12 6" role="img" aria-label="علم الكويت"><rect width="12" height="2" fill="#007a3d"/><rect y="2" width="12" height="2" fill="#fff"/><rect y="4" width="12" height="2" fill="#ce1126"/><path d="M0 0 3 2V4L0 6Z" fill="#000"/></svg>
+        <div><b>العنوان البريدي</b><span>الكويت، الصالحية، عمارة التجار 6091</span></div>
+      </div>
+    </div>
+    <div class="socials">
+      <a rel="noopener noreferrer" class="soc" href="https://ig.me/m/modyalaf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>
+        <span><b>رسالة مباشرة على الإنستقرام</b><small>تفتح المحادثة على طول</small></span>
+      </a>
+      <a rel="noopener noreferrer" class="soc" href="https://instagram.com/modyalaf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+        <span><b>إنستقرام @modyalaf</b><small>شوف كل شغلنا</small></span>
+      </a>
+      <a rel="noopener noreferrer" class="soc" href="https://www.tiktok.com/@modyalaf">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M16 3c.4 2.4 1.9 3.9 4.3 4.1v3.1c-1.6 0-3-.5-4.3-1.3v6.4a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v3.2a2.7 2.7 0 1 0 1.9 2.6V3H16z"/></svg>
+        <span><b>تيك توك @modyalaf</b><small>افتح الحساب واضغط رسالة</small></span>
+      </a>
+    </div>
+  </div>
+  <div class="wrap fine">الأسعار تقديرية بالريال السعودي. المقاطع المعروضة من إنتاج فريق modyalaf بالذكاء الاصطناعي.</div>
+</footer>
+
+<div class="pbar" id="pbar" aria-hidden="true"><span>الإجمالي التقديري<b id="pbTot"></b></span><a class="btn s" href="#sum" tabindex="-1">الملخص والطلب</a></div>
+
+<script>
+{
+/* ============================================================
+   الأسعار: غيّرها من هنا (بالريال السعودي)
+   ============================================================ */
+const PRICES = {
+  perSecond: 30,          // سعر الثانية الأساسي
+  minSeconds: 10,         // أقل مدة تنحسب (الأقل منها ينحسب كأنه 10 ثواني)
+  voicePerSecond: [0, 12, 24], // إضافة لكل ثانية: بدون / تعليق صوتي (سعودي أو فصحى) / شخصية تتكلم
+  freeRevisions: 1,       // جولات تعديل مجانية
+  extraRevision: 15,      // سعر التعديل لكل ثانية من طول المشهد المعدّل (من الجولة الثانية)
+  visit: 500,             // زيارة التصوير (مبلغ ثابت مرة وحدة)
+  rushPct: 25,            // نسبة التسليم المستعجل
+  qtyDiscount: [[5, 15], [3, 10]], // [من عدد, نسبة الخصم]
+  offerPct: 47,           // خصم العرض الخاص (على الإنتاج، ما يشمل الزيارة)
+  offerEnd: "2026-12-25T23:59:59+03:00" // نهاية العرض بتوقيت الرياض
+};
+// نوع الفيديو: المدة المسموحة لكل نوع (بالثواني، كل 5 ثواني)
+const TYPES = [
+  {name: "فيديو لمنتجاتك", min: 5, max: 25, def: 20},
+  {name: "قصة لمنتجك وشخصية تتكلم", min: 50, max: 120, def: 60}
+];
+/* ============================================================ */
+
+const $ = i => document.getElementById(i);
+const fmt = n => Math.round(n).toLocaleString("en-US"); // أرقام إنجليزية في كل الصفحة
+// رمز الريال السعودي الرسمي
+const SAR = '<svg class="sar" viewBox="0 0 24 24" role="img" aria-label="ريال سعودي"><path d="m20 19.5-5.5 1.2"/><path d="M14.5 4v11.22a1 1 0 0 0 1.242.97L20 15.2"/><path d="m2.978 19.351 5.549-1.363A2 2 0 0 0 10 16V2"/><path d="M20 10 4 13.5"/></svg>';
+const sar = n => fmt(n) + "\u00a0" + SAR;
+const end = new Date(PRICES.offerEnd).getTime();
+const voiceNames = ["بدون تعليق صوتي", "تعليق صوتي", "شخصية تتكلم"];
+const vName = v => v === 1 ? "تعليق صوتي " + (document.querySelector("input[name=dial]:checked")?.value || "بلهجة سعودية") : voiceNames[v];
+
+$("offerTitle").textContent = "عرض خاص: خصم " + fmt(PRICES.offerPct) + "% على الإنتاج";
+$("visitSm").innerHTML = "+" + sar(PRICES.visit) + " مرة وحدة";
+$("rushSm").textContent = "خلال 48 ساعة، +" + fmt(PRICES.rushPct) + "%";
+$("revHint").innerHTML = (PRICES.freeRevisions === 1 ? "أول جولة تعديل وحدة بس مجانية" : "أول " + fmt(PRICES.freeRevisions) + " جولة مجانية") + " وتشمل كل المشاهد. بعدها التعديل ينحسب على طول المشهد: كل ثانية تتعدل بـ " + sar(PRICES.extraRevision) + "، يعني مشهد " + fmt(5) + " ثواني بـ " + sar(5 * PRICES.extraRevision) + ". حدد تحت طول المشاهد اللي بتعدلها.";
+
+const tl = $("tl");
+
+function days(sec, rush) {
+  if (rush) return "خلال 48 ساعة";
+  const d = sec <= 30 ? "3 إلى 4 أيام" : sec <= 60 ? "4 إلى 6 أيام" : "6 إلى 9 أيام";
+  return "خلال " + d;
+}
+$("faqDel").textContent = "إعلان لين 30 ثانية تستلمه خلال 3 إلى 4 أيام، ولين دقيقة خلال 4 إلى 6 أيام، والأطول خلال 6 إلى 9 أيام بعد اعتماد السيناريو. وفيه تسليم مستعجل خلال 48 ساعة.";
+
+function offerOn() { return Date.now() < end; }
+// أسعار البداية في بطاقات النوعين، وأرقام قسم الخيارات، كلها من PRICES
+[0, 1].forEach(i => {
+  const a = Math.max(TYPES[i].min, PRICES.minSeconds) * (PRICES.perSecond + (i ? PRICES.voicePerSecond[2] : 0)), on = offerOn();
+  $("from" + i).innerHTML = "يبدأ من " + sar(on ? a * (1 - PRICES.offerPct / 100) : a) + (on ? " <s>" + sar(a) + "</s>بعد الخصم" : "");
+});
+document.querySelectorAll("[data-mp]").forEach(e => e.innerHTML = sar(+e.dataset.mp));
+document.querySelectorAll("[data-o]").forEach(e => e.innerHTML = {v1: sar(PRICES.voicePerSecond[1]), v2: sar(PRICES.voicePerSecond[2]), rev: sar(PRICES.extraRevision), visit: sar(PRICES.visit), rush: fmt(PRICES.rushPct)}[e.dataset.o]);
+
+let summary = "";
+let state = null;
+function calc() {
+  const type = +document.querySelector("input[name=type]:checked").value, T = TYPES[type], S = $("sec");
+  if (+S.min !== T.min || +S.max !== T.max || !tl.children.length) {
+    S.min = T.min; S.max = T.max; S.value = Math.min(T.max, Math.max(T.min, +S.value));
+    tl.innerHTML = "<i></i>".repeat((T.max - T.min) / 5 + 1);
+    $("scale").innerHTML = [T.min, (T.min + T.max) / 2, T.max].map(s => "<span>" + fmt(s) + " ث</span>").join("");
+  }
+  // القصة دايم فيها شخصية تتكلم، وفيديو المنتج بدونها
+  ["v0", "v1", "dsa", "dfu"].forEach(i => $(i).disabled = type === 1);
+  $("v2").disabled = type === 0;
+  if (type === 1) $("v2").checked = true; else if ($("v2").checked) $("v1").checked = true;
+  $("typeOut").textContent = type ? fmt(T.min) + " ثانية وفوق" : "أقل من 30 ثانية";
+  $("voiceHint").textContent = type ? "القصة فيها شخصية تتكلم بحركة شفايف مطابقة." : "الشخصية اللي تتكلم تجي مع «قصة لمنتجك» فوق.";
+  const sec = +S.value;
+  const voice = +document.querySelector("input[name=voice]:checked").value;
+  const rev = +$("rev").value;
+  const fmts = [["f916","عمودي 9:16"],["f11","مربع 1:1"],["f169","عرضي 16:9"]].filter(([i]) => $(i).checked);
+  const visit = $("visit").checked, rush = $("rush").checked;
+  let qty = Math.min(30, Math.max(1, parseInt($("qty").value) || 1));
+
+  const billSec = Math.max(sec, PRICES.minSeconds);
+  const rate = PRICES.perSecond + PRICES.voicePerSecond[voice];
+  const base = billSec * rate;
+  const paidRev = Math.max(0, rev - PRICES.freeRevisions), rsec = +$("rsec").value;
+  const extraRev = paidRev * rsec * PRICES.extraRevision;
+  $("rsBox").hidden = !paidRev;
+  $("rsOut").textContent = fmt(rsec) + (rsec <= 10 ? " ثواني" : " ثانية");
+  $("rsec").style.setProperty("--p", (rsec - 1) / 29 * 100 + "%");
+  let one = base + extraRev;
+  const rushAdd = rush ? one * PRICES.rushPct / 100 : 0;
+  one += rushAdd;
+  const prod = one * qty;
+  const qd = (PRICES.qtyDiscount.find(([n]) => qty >= n) || [0, 0])[1];
+  const qAmt = prod * qd / 100;
+  const afterQ = prod - qAmt;
+  const on = offerOn();
+  const oAmt = on ? afterQ * PRICES.offerPct / 100 : 0;
+  const visitAmt = visit ? PRICES.visit : 0;
+  const full = afterQ + visitAmt;
+  const total = afterQ - oAmt + visitAmt;
+
+  // المبلغ الأخضر تحت كل خيار: لكل الفيديوهات، بعد خصم الكمية والعرض، فمجموعها يطابق الإجمالي
+  const k = qty * (1 - qd / 100);
+  const off = on ? 1 - PRICES.offerPct / 100 : 1;
+  const forQty = qty > 1 ? " <small>لـ " + fmt(qty) + " فيديوهات</small>" : "";
+  const amt = (id, a, fixed = 0) => {
+    const was = a * k + fixed, now = a * k * off + fixed;
+    $(id).innerHTML = was <= 0 ? "مشمول بدون إضافة" : "= " + sar(now) + (now < was - 0.5 ? " <s>" + sar(was) + "</s>" : "") + (a > 0 ? forQty : "");
+  };
+  const plus = a => a > 0 ? "+" + sar(a * k * off) : "بدون إضافة";
+  amt("secAmt", billSec * PRICES.perSecond);
+  amt("voiceAmt", billSec * PRICES.voicePerSecond[voice]);
+  PRICES.voicePerSecond.forEach((r, i) => $("v" + i + "p").innerHTML = plus(billSec * r));
+  amt("revAmt", extraRev);
+  $("fmtAmt").textContent = "مشمول بدون إضافة";
+  if (visit || rush) amt("addAmt", rushAdd, visitAmt); else $("addAmt").textContent = "بدون إضافات";
+  $("rushP").innerHTML = plus((base + extraRev) * PRICES.rushPct / 100);
+  $("qtyAmt").innerHTML = "إنتاج " + (qty > 1 ? fmt(qty) + " فيديوهات" : "الفيديو") + " = " + sar(afterQ - oAmt) + (afterQ - oAmt < prod - 0.5 ? " <s>" + sar(prod) + "</s>" : "");
+
+  // الشكل
+  const p = (sec - T.min) / (T.max - T.min) * 100;
+  $("sec").style.setProperty("--p", p + "%");
+  $("rev").style.setProperty("--p", (rev - 1) / 5 * 100 + "%");
+  $("secOut").textContent = fmt(sec) + " ثانية";
+  $("secHint").innerHTML = "الثانية بـ " + sar(rate) + (voice ? " شامل الصوت" : "") + (sec < PRICES.minSeconds ? "، وأقل مدة تنحسب " + fmt(PRICES.minSeconds) + " ثواني" : "") + ".";
+  const on24 = (sec - T.min) / 5 + 1;
+  [...tl.children].forEach((c, i) => c.className = i < on24 ? "" : "off");
+  $("voiceOut").innerHTML = voice ? "+" + sar(PRICES.voicePerSecond[voice]) + " للثانية" : "مجاني";
+  $("revOut").textContent = fmt(rev) + (rev === 1 ? " جولة" : rev === 2 ? " جولتين" : " جولات");
+  $("revs").innerHTML = Array.from({length: 6}, (_, i) => `<i class="${i < rev ? (i < PRICES.freeRevisions ? "free" : "paid") : ""}"></i>`).join("");
+  $("fmtOut").textContent = fmts[0] ? fmts[0][1] : "عمودي 9:16";
+  $("qty").value = qty;
+  $("qtyOut").textContent = fmt(qty) + (qty === 1 ? " فيديو" : " فيديوهات");
+  const next = PRICES.qtyDiscount.slice().reverse().find(([n]) => qty < n);
+  $("qtyHint").textContent = qd ? "خصم الكمية " + fmt(qd) + "% مفعّل" + (next ? "، ومن " + fmt(next[0]) + " فيديوهات يصير " + fmt(next[1]) + "%" : "") + "." : "من " + fmt(PRICES.qtyDiscount[1][0]) + " فيديوهات فوق تاخذ خصم " + fmt(PRICES.qtyDiscount[1][1]) + "%، ومن " + fmt(PRICES.qtyDiscount[0][0]) + " خصم " + fmt(PRICES.qtyDiscount[0][1]) + "%.";
+
+  const L = [
+    [(type ? "قصة " : "فيديو منتج ") + fmt(billSec) + " ثانية × " + sar(PRICES.perSecond), billSec * PRICES.perSecond],
+  ];
+  if (voice) L.push([vName(voice), billSec * PRICES.voicePerSecond[voice]]);
+  if (extraRev) L.push(["تعديل " + fmt(rsec) + " ث × " + sar(PRICES.extraRevision) + " × " + fmt(paidRev) + (paidRev === 1 ? " جولة" : " جولات"), extraRev]);
+  if (rush) L.push(["تسليم مستعجل", rushAdd]);
+  if (qty > 1) L.push(["× " + fmt(qty) + " فيديوهات", prod, "sub"]);
+  if (qAmt) L.push(["خصم الكمية " + fmt(qd) + "%", -qAmt, "disc"]);
+  if (oAmt) L.push(["خصم العرض " + fmt(PRICES.offerPct) + "%", -oAmt, "disc"]);
+  if (visit) L.push(["زيارة التصوير", visitAmt]);
+  $("lines").innerHTML = L.map(([a, b, c]) => `<li class="${c === "disc" ? "disc" : ""}"><span>${a}</span><span>${b < 0 ? "− " + sar(-b) : sar(b)}</span></li>`).join("");
+
+  $("old").innerHTML = on ? sar(full) : "";
+  $("tot").innerHTML = fmt(total) + " " + SAR;
+  $("pbTot").innerHTML = $("tot").innerHTML;
+  const saved = qAmt + oAmt;
+  $("save").innerHTML = saved ? "توفّر " + sar(saved) : "";
+  $("save").hidden = !saved;
+  $("meta").textContent = "التسليم " + days(sec, rush) + " بعد اعتماد السيناريو.";
+
+  summary = [
+    "السلام عليكم، حاب أطلب إعلان فيديو:",
+    "• العدد: " + qty + (qty === 1 ? " فيديو" : " فيديوهات"),
+    "• النوع: " + T.name,
+    "• المدة: " + sec + " ثانية",
+    "• الصوت: " + vName(voice),
+    "• جولات التعديل: " + rev + (paidRev ? " (طول المشاهد المعدلة في كل جولة زيادة: " + rsec + (rsec <= 10 ? " ثواني)" : " ثانية)") : ""),
+    "• المقاس: " + (fmts[0] ? fmts[0][1] : "عمودي 9:16"),
+    "• زيارة تصوير: " + (visit ? "نعم" : "لا"),
+    "• التسليم: " + (rush ? "مستعجل 48 ساعة" : "عادي"),
+    "• السعر التقديري: " + Math.round(total) + " ر.س" + (on ? " (بعد خصم العرض " + PRICES.offerPct + "%)" : ""),
+    "",
+    "الشروط اللي وافقت عليها:",
+    "• عربون 50% قبل البدء، وما يبدأ الشغل قبل وصوله، والباقي قبل استلام الملف النهائي.",
+    "• أعتمد السيناريو كتابيًا، وتغيير الفكرة أو النص بعد الاعتماد طلب جديد بسعر جديد.",
+    "• أول جولة تعديل مجانية وتشمل كل المشاهد، وبعدها التعديل بـ " + PRICES.extraRevision + " ر.س لكل ثانية من طول المشهد المعدّل.",
+    "• مدة التسليم تبدأ بعد العربون واستلام كل المواد واعتماد السيناريو، وتأخيري يوقف العداد.",
+    "• ما فيه استرجاع بعد بدء الشغل ولا بعد التسليم.",
+    "• نتيجة الذكاء الاصطناعي ممكن تختلف شوي عن تخيلي، وأنا مسؤول عن حقوق الشعار والمواد اللي أرسلها.",
+    "• تقدرون تعرضون الفيديو في أعمالكم إلا لو طلبت غير كذا كتابيًا، ونشره في حساباتكم مو شرط، وما يصير إلا بموافقتكم.",
+  ].concat(visit ? ["• الزيارة تندفع مقدّم، وما يشملها الخصم، وما تسترجع بعد تحديد الموعد."] : [], on ? ["• خصم العرض للطلبات اللي يوصل عربونها قبل نهاية العرض."] : []).join("\n");
+  state = {type, sec, total};
+}
+
+// أصوات قصيرة تنصنع في المتصفح (بدون ملفات)، ما تشتغل إلا بعد لمسة من الزائر، وفيه زر كتم
+let ac = null, muted = false;
+const unlock = () => {
+  const C = window.AudioContext || window.webkitAudioContext;
+  if (!ac && C) ac = new C();
+  if (ac && ac.state === "suspended") ac.resume().catch(() => {});
+};
+["pointerdown", "touchend", "keydown"].forEach(t => addEventListener(t, unlock, {capture: true, passive: true}));
+const tone = (f, at, dur, vol, type = "sine") => {
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(0, at); g.gain.linearRampToValueAtTime(vol, at + .01); g.gain.exponentialRampToValueAtTime(.0001, at + dur);
+  o.connect(g).connect(ac.destination); o.start(at); o.stop(at + dur + .02);
+};
+const sfx = (kind, pos = 0) => {
+  if (muted || !ac || ac.state !== "running") return;
+  const t = ac.currentTime;
+  if (kind === "tickUp") tone(760 + pos * 640, t, .035, .035, "triangle");
+  else if (kind === "tickDown") tone(560 + pos * 320, t, .03, .025, "triangle");
+  else if (kind === "up") { tone(988, t, .045, .035); tone(1480, t + .035, .06, .03); }
+  else if (kind === "down") tone(440, t, .05, .025);
+  else tone(1175, t, .04, .03);
+};
+$("mute").onclick = () => { muted = !muted; $("mute").textContent = "أصوات الحاسبة: " + (muted ? "مكتومة" : "شغالة"); $("mute").classList.toggle("off", muted); };
+
+// بعد أي تغيير من الزائر: صوت قصير وحركة صغيرة على المؤشر أو الخيار اللي تغيّر، والإجمالي ينبض إذا زاد
+const replay = (el, cls) => { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); };
+const ranges = [...document.querySelectorAll("#f input[type=range]")];
+ranges.forEach(r => r.dataset.prev = r.value);
+let fxState = null; // الخيارات تطلق input وبعده change: نخلي الصوت على change ونقارن بالسعر قبل الاثنين
+function react(e) {
+  const b = fxState || state; calc();
+  const t = e?.target;
+  if (e?.type === "input" && t?.type !== "range") { fxState = b; return; }
+  fxState = null;
+  if (b) {
+    const up = state.total > b.total + .5, down = state.total < b.total - .5;
+    if (t?.type === "range") {
+      const d = +t.value - +(t.dataset.prev ?? t.value);
+      if (d) { sfx(d > 0 ? "tickUp" : "tickDown", (+t.value - +t.min) / (+t.max - +t.min)); replay(t.closest(".row, #rsBox")?.querySelector("output"), "bump"); $("secFx").hidden = true; }
+    } else {
+      sfx(up ? "up" : down ? "down" : "pick");
+      replay(t?.closest?.(".opt"), "pop");
+      if (t?.closest?.(".stepper")) replay($("qtyOut"), "bump");
+    }
+    if (up) replay($("tot"), "bump");
+  }
+  ranges.forEach(r => r.dataset.prev = r.value);
+}
+function tick() {
+  const left = end - Date.now();
+  if (left <= 0) {
+    $("count").hidden = true;
+    $("offer").hidden = true;
+    calc();
+    return false;
+  }
+  const s = Math.floor(left / 1000);
+  $("cd").textContent = fmt(Math.floor(s / 86400));
+  $("ch").textContent = fmt(Math.floor(s % 86400 / 3600));
+  $("cm").textContent = fmt(Math.floor(s % 3600 / 60));
+  $("cs").textContent = fmt(s % 60);
+  return true;
+}
+if (tick()) { const t = setInterval(() => { if (!tick()) clearInterval(t); }, 1000); }
+
+// تغيير النوع يحط المدة الافتراضية له: منتج 20 ثانية، قصة 60 ثانية
+const setSec = s => { const S = $("sec"); S.min = 5; S.max = 120; S.value = s; };
+document.querySelectorAll("input[name=type]").forEach(r => ["input", "change"].forEach(ev => r.addEventListener(ev, () => { if (r.checked && state && +r.value !== state.type) setSec(TYPES[r.value].def); })));
+document.querySelectorAll("#f input").forEach(e => e.addEventListener("input", react));
+document.querySelectorAll("#f input").forEach(e => e.addEventListener("change", react));
+$("v1box").addEventListener("click", e => { if (e.target.closest(".dial") || $("v1").disabled) return; if (!$("v1").checked) { $("v1").checked = true; react(e); } });
+document.querySelectorAll("input[name=dial]").forEach(d => d.addEventListener("change", () => { $("v1").checked = true; calc(); }));
+$("qm").onclick = e => { $("qty").value = Math.max(1, +$("qty").value - 1); react(e); };
+$("qp").onclick = e => { $("qty").value = Math.min(30, +$("qty").value + 1); react(e); };
+document.querySelectorAll(".presets button").forEach(b => b.onclick = e => {
+  const [t, s, v, r, vis] = b.dataset.p.split(",").map(Number);
+  $("t" + t).checked = true; setSec(s); $("v" + v).checked = true; $("rev").value = r;
+  $("visit").checked = !!vis; $("rush").checked = false;
+  react(e); replay(b, "bump");
+  document.querySelector(".sum").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest"});
+});
+
+// أزرار بطاقات النوعين: تختار النوع في الحاسبة وتنزل لها
+document.querySelectorAll(".pick").forEach(b => b.onclick = e => {
+  $("t" + b.dataset.type).checked = true; setSec(TYPES[b.dataset.type].def); react(e);
+  $("calc").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
+
+// الشروط: المبالغ من PRICES، والموافقة شرط قبل النسخ والإرسال
+const TERMS_VER = "22 ديسمبر 2026";
+document.querySelectorAll("[data-t=rev]").forEach(e => e.innerHTML = sar(PRICES.extraRevision));
+document.querySelectorAll("[data-t=visit]").forEach(e => e.innerHTML = sar(PRICES.visit));
+document.querySelectorAll("[data-t=end]").forEach(e => e.textContent = new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-latn", {timeZone: "Asia/Riyadh", dateStyle: "full", timeStyle: "short"}).format(end));
+$("tVer").textContent = TERMS_VER;
+const agreed = () => $("agree").checked;
+const gate = () => { const d = String(!agreed()); $("copy").setAttribute("aria-disabled", d); $("dm").setAttribute("aria-disabled", d); $("agreeBox").classList.remove("need"); };
+const need = () => { $("agreeBox").classList.add("need"); $("note").textContent = "حدد إنك اطلعت على الشروط والأحكام عشان تقدر تنسخ الملخص وترسله."; $("agree").focus(); };
+$("agree").addEventListener("change", () => { gate(); $("note").textContent = agreed() ? "انسخ الملخص والصقه في الرسالة، ونرد عليك بالتفاصيل." : "حدد الموافقة على الشروط أول، بعدها انسخ الملخص والصقه في الرسالة."; });
+$("dm").addEventListener("click", e => { if (!agreed()) { e.preventDefault(); need(); } });
+gate();
+
+$("copy").onclick = () => {
+  if (!agreed()) return need();
+  const text = summary + "\n\n✅ اطلعت على الشروط والأحكام ووافقت عليها (نسخة " + TERMS_VER + ")\nوقت الطلب: " + new Date().toLocaleString("ar-SA-u-ca-gregory-nu-latn", {timeZone: "Asia/Riyadh"});
+  const done = () => { $("note").textContent = "انتسخ الملخص. افتح الرسالة والصقه."; $("copy").textContent = "تم النسخ"; setTimeout(() => $("copy").textContent = "انسخ ملخص طلبي", 2500); };
+  const fallback = () => {
+    const ta = $("sumtxt"); ta.value = text; ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+    if (ok) done(); else $("note").textContent = text;
+  };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+};
+
+calc();
+
+// الموشن قرافيكس: يشتغل لحاله بدون صوت لما يظهر على الشاشة، ويوقف لما يطلع منها
+// اللقطات صور متحركة: تشتغل لحالها في مكانها وما تكبر أبد إلا بزر التكبير، والصوت بزر منفصل
+const clips = [...document.querySelectorAll(".work .gal img.clip")];
+const OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="m22 9-6 6M16 9l6 6"/></svg>';
+const ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+const EXP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+const au = new Audio(); au.loop = true; au.preload = "none";
+let cur = null;
+const btns = new Map();
+const paint = () => btns.forEach((b, img) => { const on = cur === img; b.innerHTML = on ? ON : OFF; b.setAttribute("aria-label", on ? "اكتم الصوت" : "شغّل الصوت"); b.classList.toggle("on", on); });
+const stop = () => { au.pause(); cur = null; paint(); };
+const anim = img => img.dataset.anim;
+const poster = img => anim(img).replace(/\.webp$/, ".jpg");
+// تبدأ اللقطة من أولها: نرجع الصورة الثابتة ثم المتحركة
+const restart = img => { img.src = poster(img); requestAnimationFrame(() => { img.src = anim(img); }); };
+
+const box = document.createElement("div");
+box.className = "box"; box.hidden = true;
+box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "اللقطة مكبرة");
+box.innerHTML = '<img alt=""><button type="button" class="x" aria-label="سكّر">×</button>';
+document.body.append(box);
+let opener = null;
+const closeBox = () => { box.hidden = true; box.querySelector("img").removeAttribute("src"); paused = false; queue(); opener?.focus(); };
+box.addEventListener("click", e => { if (e.target === box || e.target.closest(".x")) closeBox(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) closeBox(); });
+
+clips.forEach(img => {
+  const f = img.parentElement;
+  const e = document.createElement("button");
+  e.type = "button"; e.className = "exp"; e.innerHTML = EXP; e.setAttribute("aria-label", "كبّر اللقطة");
+  f.append(e);
+  e.onclick = () => { opener = e; if (cur && cur !== img) stop(); paused = true; apply(); box.querySelector("img").src = anim(img); box.hidden = false; box.querySelector(".x").focus(); };
+  const a = img.dataset.a;
+  if (!a) return;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "snd";
+  f.append(b); btns.set(img, b);
+  b.onclick = () => {
+    if (cur === img) return stop();
+    cur = img; au.src = a; restart(img); paint(); queue();
+    au.play().catch(stop);
+  };
+});
+paint();
+// تخفيف اللاق: في القوائم تحت تتحرك بس لقطتين في نفس الوقت (الأوضح على الشاشة)،
+// والباقي صورة ثابتة. إذا تكبرت لقطة، كل اللقطات الثانية توقف. وإذا طلع الزائر من الصفحة، كلها توقف.
+// فيديوهات أول الصفحة الثلاثة: فيديو حقيقي (أنعم بكثير)، يشتغل لحاله بدون صوت وفي مكانه.
+// ما نشغله من الكود أبد، وإذا الجهاز ما شغّله في مكانه أو حاول يكبره، نبدله بالصورة المتحركة.
+const heroVids = [...document.querySelectorAll("video.hv")];
+// اللقطات تحت ما تبدأ إلا بعد ما تشتغل فيديوهات أول الصفحة (أو بعد 4 ثواني)، عشان ما تزاحمها
+let heroReady = false;
+const heroCheck = () => { if (!heroReady && heroVids.every(v => v.dataset.ok || !v.isConnected)) { heroReady = true; if (typeof queue === "function") queue(); } };
+setTimeout(() => { heroReady = true; if (typeof queue === "function") queue(); }, 4000);
+const toImg = v => {
+  if (!v.isConnected) return;
+  const img = document.createElement("img");
+  img.className = "clip"; img.alt = ""; img.decoding = "async"; img.src = v.dataset.fb;
+  v.replaceWith(img);
+  heroCheck();
+};
+heroVids.forEach(v => {
+  v.muted = true; v.playsInline = true;
+  v.addEventListener("playing", () => { v.dataset.ok = "1"; heroCheck(); });
+  v.addEventListener("webkitbeginfullscreen", () => { try { v.webkitExitFullscreen(); } catch (e) {} toImg(v); });
+  v.addEventListener("error", () => toImg(v));
+  const t0 = Date.now();
+  const check = () => { if (v.dataset.ok || !v.isConnected) return; if ((v.readyState >= 3 && v.paused) || Date.now() - t0 > 8000) toImg(v); else setTimeout(check, 700); };
+  setTimeout(check, 1500);
+});
+const allClips = [...document.querySelectorAll("img.clip[data-anim]")];
+const heroClips = allClips.filter(i => !i.closest(".work"));
+const MAX_LIVE = 2;
+const ratio = new Map();
+let paused = false, sched = 0;
+const setAnim = (img, on) => { const want = on ? anim(img) : poster(img); if (img.getAttribute("src") !== want) img.src = want; };
+const dist = i => { const r = i.getBoundingClientRect(); return Math.abs(r.top + r.height / 2 - innerHeight / 2); };
+function apply() {
+  sched = 0;
+  heroVids.forEach(v => { if (!v.isConnected) return; if (paused || document.hidden) v.pause(); else if (v.dataset.ok && v.paused) v.play().catch(() => {}); });
+  if (paused || document.hidden) { allClips.forEach(i => setAnim(i, false)); return; }
+  heroClips.forEach(i => setAnim(i, (ratio.get(i) || 0) > 0));
+  if (!heroReady) { clips.forEach(i => setAnim(i, false)); return; }
+  const vis = clips.filter(i => (ratio.get(i) || 0) > 0)
+    .sort((a, b) => (ratio.get(b) - ratio.get(a)) || (dist(a) - dist(b)));
+  let pick = vis.slice(0, MAX_LIVE);
+  if (cur && vis.includes(cur) && !pick.includes(cur)) pick = [cur].concat(pick.slice(0, MAX_LIVE - 1));
+  clips.forEach(i => setAnim(i, pick.includes(i)));
+}
+function queue() { if (!sched) sched = requestAnimationFrame(apply); }
+if ("IntersectionObserver" in window) {
+  // إذا طلعت اللقطة اللي صوتها شغال من الشاشة، يسكت الصوت
+  const io = new IntersectionObserver(es => es.forEach(x => { if (!x.isIntersecting && x.target === cur) stop(); }), {threshold: 0});
+  clips.forEach(i => io.observe(i));
+  const live = new IntersectionObserver(es => { es.forEach(x => ratio.set(x.target, x.isIntersecting ? x.intersectionRatio : 0)); queue(); }, {threshold: [0, .15, .3, .5, .7, .85, 1]});
+  allClips.forEach(i => live.observe(i));
+  addEventListener("scroll", queue, {passive: true});
+  addEventListener("resize", queue);
+} else {
+  allClips.forEach(i => ratio.set(i, 1));
+  queue();
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); queue(); });
+}
+</script>
+<script>
+// حركة الصفحة مع النزول: البداية تتحول من شاشة كاملة لجوال، والجمل تنملي، والعناصر تطلع، و"كيف نشتغل" يتغير خطوة خطوة
+{
+const rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const io = "IntersectionObserver" in window && !rm ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), {threshold: .12, rootMargin: "0px 0px -6% 0px"}) : null;
+document.querySelectorAll("#f > .row, .tsum li, .gal figure").forEach(e => e.classList.add("rv"));
+document.querySelectorAll(".rv").forEach(e => io ? io.observe(e) : e.classList.add("in"));
+const $ = i => document.getElementById(i), pin = $("how"), hx = $("top"), hs = hx.querySelector(".hxs");
+const sts = [...pin.querySelectorAll(".st")], sps = [...pin.querySelectorAll(".sp")], says = [...document.querySelectorAll(".say p")];
+const cl = v => Math.min(1, Math.max(0, v)), prog = el => { const r = el.getBoundingClientRect(); return cl(-r.top / Math.max(1, r.height - innerHeight)); };
+const ease = t => 1 - Math.pow(1 - t, 3);
+let raf = 0, last = 0;
+if (rm) { hs.style.setProperty("--e", 1); hs.style.setProperty("--p", 1); says.forEach(p => p.style.setProperty("--f", "100%")); }
+const frame = () => {
+  raf = 0;
+  const vh = innerHeight;
+  if (!rm) {
+    const hp = prog(hx);
+    hs.style.setProperty("--p", hp.toFixed(3));
+    hs.style.setProperty("--e", ease(cl(hp / .62)).toFixed(3));
+    says.forEach(p => { const r = p.getBoundingClientRect(); p.style.setProperty("--f", (cl((vh * .85 - r.top) / (vh * .4)) * 100).toFixed(1) + "%"); });
+  }
+  const p = prog(pin);
+  $("sbar").style.width = p * 100 + "%";
+  const i = Math.min(sts.length - 1, Math.floor(p * sts.length));
+  if (i !== last) { last = i; sts.forEach((s, j) => s.classList.toggle("on", j === i)); sps.forEach((s, j) => s.classList.toggle("on", j === i)); }
+  const fr = $("f").getBoundingClientRect(), sr = $("sum").getBoundingClientRect();
+  $("pbar").classList.toggle("show", fr.top < vh * .6 && fr.bottom > vh * .3 && sr.top > vh * .9);
+};
+addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(frame); }, {passive: true});
+addEventListener("resize", frame);
+frame();
+}
+</script>
+
+</body>
+</html>
