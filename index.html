@@ -559,6 +559,7 @@ footer p,.addr span{color:#a1a1a6}
     <div class="kind" id="library"><h3>مكتبة الأعمال</h3><span>لقطات قصيرة</span></div>
     <p class="lead">لقطات من 5 إلى 7 ثواني من مشاريع مختلفة سويناها كاملة بالذكاء الاصطناعي: المكان والشخصيات والإضاءة، بدون تصوير. تشتغل لحالها، واضغط زر الصوت على أي لقطة عشان تسمعها.</p>
     <div class="gal" id="lib">
+      <figure><img class="clip" src="https://d2ol7oe51mr4n9.cloudfront.net/user_39h5qK9VpgchGpWady4zHDWOOFB/88014e7d-d9e5-4a7b-ae20-fe16e50d00d9.jpg" data-p="https://d2ol7oe51mr4n9.cloudfront.net/user_39h5qK9VpgchGpWady4zHDWOOFB/88014e7d-d9e5-4a7b-ae20-fe16e50d00d9.jpg" data-anim="https://d2ol7oe51mr4n9.cloudfront.net/user_39h5qK9VpgchGpWady4zHDWOOFB/0397058c-5f03-471a-b8c1-b9b9265661b0.webp" alt="ضبان ونور" decoding="async" data-a="https://d2ol7oe51mr4n9.cloudfront.net/user_39h5qK9VpgchGpWady4zHDWOOFB/0b1394dd-56ce-49c9-b251-6fc06dd1b335.mp3"><figcaption><b>ضبان ونور</b><small>كوميديا وحوار سعودي</small></figcaption></figure>
       <figure><img class="clip" src="p01.jpg" data-anim="p01.webp" alt="حارة الطيبين" decoding="async" data-a="p01.mp3"><figcaption><b>حارة الطيبين</b><small>مشهد جماعي بالليل</small></figcaption></figure>
       <figure><img class="clip" src="p02.jpg" data-anim="p02.webp" alt="الجمل يوقف" decoding="async" data-a="p02.mp3"><figcaption><b>الجمل يوقف</b><small>حركة وغبار حقيقي</small></figcaption></figure>
       <figure><img class="clip" src="p03.jpg" data-anim="p03.webp" alt="راعي الإبل" decoding="async" data-a="p03.mp3"><figcaption><b>راعي الإبل</b><small>المراح وقت الغروب</small></figcaption></figure>
@@ -1193,7 +1194,7 @@ const btns = new Map();
 const paint = () => btns.forEach((b, img) => { const on = cur === img; b.innerHTML = on ? ON : OFF; b.setAttribute("aria-label", on ? "اكتم الصوت" : "شغّل الصوت"); b.classList.toggle("on", on); });
 const stop = () => { au.pause(); cur = null; paint(); };
 const anim = img => img.dataset.anim;
-const poster = img => anim(img).replace(/\.webp$/, ".jpg");
+const poster = img => img.dataset.p || anim(img).replace(/\.webp$/, ".jpg");
 // تبدأ اللقطة من أولها: نرجع الصورة الثابتة ثم المتحركة
 const restart = img => { img.src = poster(img); requestAnimationFrame(() => { img.src = anim(img); }); };
 
